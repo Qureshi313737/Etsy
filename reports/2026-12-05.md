@@ -37,28 +37,33 @@
 ### ✍️ SEO upgrade (suggestion - suggest-only mode (seo.auto_apply: false))
 **Old title:** Animated E-Commerce Website Template | Multi-Category Online Store HTML Template | Editable Colors | Digital Download
 
-**New title:** `Ecommerce Template, Animated E, Commerce Website Template, Multi, Category Online Store HTML Template, Editable Colors, Digital Download`
+**New title:** `Ecommerce Website Template, Animated Online Store HTML Template, Responsive Shop Website Design, Editable Digital Download`
 
 **New 13 tags (copy-paste):**
 ```
-website template, ecommerce template, digital download, online store, small business, business template, business templates, shopify template, canva template, business planner, invoice template, animated emote, animated overlay
+ecommerce template, website template, online store html, html shop template, animated website, ecommerce website, responsive website, storefront template, small business site, boutique website, digital download, web design template, html site template
 ```
-Added: business templates, shopify template, canva template, business planner, invoice template, animated emote, animated overlay · Removed: store template, html template, shop website, website design, no code website, animated website, responsive site
+Added: online store html, html shop template, ecommerce website, responsive website, storefront template, small business site, boutique website, web design template, html site template · Removed: store template, html template, shop website, online store, small business, website design, no code website, business template, responsive site
 
 **Description ki shuruaat (first 160 chars Google/Etsy dono padhte hain):**
-> Looking for a ecommerce template? This Animated E is an instant digital download - ready to use, easy to customise and fully yours after purchase. No shipping and no waiting: get the files right after checkout.
-- _Main search phrase 'ecommerce template' title ke shuru mein rakha (competitors mein sabse common)._
-- _Competitors ke top-ranked listings ke proven long-tail tags add kiye._
+> Launch your brand with this animated ecommerce website template, built as a responsive single-file HTML online store that is fully customizable in minutes. Designed for modern online shops, this digital download includes interactive category cards, a working cart drawer, and quick-view popups. Customize colors easily with CSS variables to create a unique storefront without complex build tools.
+- _Placed the high-intent search phrase 'Ecommerce Website Template' right at the beginning of the title for maximum Etsy search algorithm indexing._
+- _Replaced generic one-word tags with exact-match 2-3 word queries used by business owners searching for turnkey web code._
+- _Front-loaded the main keyword within the first 160 characters of the description for immediate buyer clarity and search snippet optimization._
 
 ### ✅ Aapke liye to-do (jo API se nahi ho sakta)
+- [ ] Add a prominent link to a live browser demo in the listing images and description so buyers can test animations and responsiveness before buying.
+- [ ] Re-evaluate pricing strategy: $759 is in the 95th percentile against an Etsy median of $12.99; consider aligning the price with typical template rates or explicitly detailing extended commercial developer rights to justify the premium tier.
+- [ ] Include a short 15-second video walkthrough showing how easily colors change in the CSS root variables and demonstrating the cart drawer interaction.
+- [ ] Provide a clear graphic in the listing gallery illustrating that this is an instant digital download file requiring no physical shipping.
 - [ ] 7 photos - 8-10 tak le jao
 
 ### 📣 Free social posts (copy-paste)
-- **Instagram:** 🚀 New: Animated E - instant download, ready to customise. Link in bio! #websitetemplate #ecommercetemplate #storetemplate #htmltemplate #shopwebsite #digitaldownload #etsy #digitaldownload #template #smallbusiness
-- **Facebook:** Save hours of work: Animated E is ready to use today. Instant download on Etsy 👉
-- **TikTok/Reels hook:** POV: you launch your site in an afternoon with this ecommerce template ⚡
-- **Reddit title** (sirf allowed subreddits mein, self-promo rules padh ke): I built a ecommerce template - would love feedback on the design
-_Copy source: rules_
+- **Instagram:** Ready to launch your online shop without dealing with heavy frameworks? 💻 Our animated HTML e-commerce template gives you a self-contained storefront with interactive categories, a cart drawer, and customizable CSS colors. Tap the link in bio to download and launch today!
+- **Facebook:** Looking for a clean, professional web storefront you truly own? This single-file animated HTML ecommerce template includes product grids, quick-view popups, and full mobile responsiveness. Check out the link below to view the features and start customizing your brand site.
+- **TikTok/Reels hook:** Stop paying monthly website platform fees when you can launch your own store with a single HTML file.
+- **Reddit title** (sirf allowed subreddits mein, self-promo rules padh ke): Built a self-contained single-file HTML/CSS/JS ecommerce storefront template with quick-view and cart drawer - feedback welcome
+_Copy source: gemini_
 
 ## 📌 Pinterest (10 pins, channel: `rss`)
 Pins RSS feed mein add ho gaye - Pinterest inhe khud aapke board par publish karega.
@@ -82,19 +87,6 @@ Pins RSS feed mein add ho gaye - Pinterest inhe khud aapke board par publish kar
 |---|---|---|---|
 | Real Estate Website Template | Animated… | 2026-11-26 | 0 → 0 | 0.0 → 0 |
 
-## 🌍 Weekly market pulse
-| Product keyword | Competitors | Median price | Aapka price position |
-|---|---|---|---|
-| animated | 278,359 (+4,738) | $7.63 | 96% competitors se mehenga |
-| real estate website template | 1,335 (+36) | $39.60 | 94% competitors se mehenga |
-| propconnect property marketplace website | 1 | $0.00 | - |
-| aurora dark | 3,035 (+103) | $20.00 | 100% competitors se mehenga |
-| pulse fitness studio website | 2 | $49.00 | 100% competitors se mehenga |
-| animated fitness website template | 13 (+2) | $24.90 | 100% competitors se mehenga |
-| fitforge fitness website template | 1 | $0.00 | - |
-| interactive 3d heart anatomy | 2 | $39.99 | 100% competitors se mehenga |
-| interactive 3d eye anatomy | 3 | $45.50 | 100% competitors se mehenga |
-
 ## 🔻 Sabse weak 5 products
 | Product | Score | Diagnosis | Views 30d | Sales 30d | Quality |
 |---|---|---|---|---|---|
@@ -104,4 +96,4 @@ Pins RSS feed mein add ho gaye - Pinterest inhe khud aapke board par publish kar
 | [Aurora Dark E-commerce Template, Responsive…](https://www.etsy.com/listing/4574345062/modern-e-commerce-website-template) | 0.44 | momentum | 3 | 0 | 85 |
 | [PULSE Fitness Studio Website Template, Bold…](https://www.etsy.com/listing/4574814771/premium-fitness-website-template) | 0.44 | momentum | 3 | 0 | 85 |
 
-_Generated by Etsy Growth Engine · LLM: rule-based (free)_
+_Generated by Etsy Growth Engine · LLM: gemini_
