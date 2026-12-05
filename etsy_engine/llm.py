@@ -88,7 +88,7 @@ class LLM:
                 "contents": [{"role": "user", "parts": [{"text": prompt}]}],
                 "generationConfig": {
                     "temperature": self.cfg.get("llm.temperature", 0.7),
-                    "maxOutputTokens": max_tokens,
+                    "maxOutputTokens": max(max_tokens, 8192),  # room for thinking + full JSON
                     "responseMimeType": "application/json",
                 },
             },
