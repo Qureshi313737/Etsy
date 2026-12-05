@@ -26,11 +26,28 @@ jobs:
 
       - run: pip install -r requirements.txt
 
-      - name: Checkout pins site (for Pinterest RSS / bulk CSV)
+      - name: Resolve pins site repo
+        id: siterepo
         if: ${{ vars.SITE_REPO != '' }}
+        env:
+          RAW: ${{ vars.SITE_REPO }}
+        run: |
+          # accept "owner/repo" or a full https://github.com/owner/repo link
+          r="${RAW#https://}"; r="${r#http://}"; r="${r#github.com/}"; r="${r%.git}"; r="${r%/}"
+          owner="${r%%/*}"; name="${r#*/}"
+          lname="$(echo "$name" | tr 'A-Z' 'a-z')"; lowner="$(echo "$owner" | tr 'A-Z' 'a-z')"
+          if [ "$lname" = "$lowner.github.io" ]; then url="https://$lowner.github.io"; else url="https://$lowner.github.io/$name"; fi
+          echo "repo=$r" >> "$GITHUB_OUTPUT"
+          echo "url=$url" >> "$GITHUB_OUTPUT"
+          echo "Pins site repo: $r -> $url"
+
+      - name: Checkout pins site (for Pinterest RSS / bulk CSV)
+        id: site
+        if: ${{ steps.siterepo.outputs.repo != '' }}
+        continue-on-error: true   # a site problem must never stop the daily report
         uses: actions/checkout@v4
         with:
-          repository: ${{ vars.SITE_REPO }}
+          repository: ${{ steps.siterepo.outputs.repo }}
           token: ${{ secrets.SITE_DEPLOY_TOKEN }}
           path: site
 
@@ -54,6 +71,7 @@ jobs:
           SMTP_USER: ${{ secrets.SMTP_USER }}
           SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
           REPORT_EMAIL_TO: ${{ secrets.REPORT_EMAIL_TO }}
+          SITE_BASE_URL: ${{ steps.site.outcome == 'success' && steps.siterepo.outputs.url || '' }}
         run: python -m etsy_engine daily
 
       - name: Save history, tokens and report
@@ -66,7 +84,8 @@ jobs:
           git push
 
       - name: Publish pins site
-        if: ${{ vars.SITE_REPO != '' }}
+        if: ${{ steps.site.outcome == 'success' }}
+        continue-on-error: true
         working-directory: site
         run: |
           git config user.name "etsy-engine-bot"

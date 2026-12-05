@@ -46,22 +46,18 @@ pinterest:
   focus_share: 0.5              # aadhe pins weak product ke liye, baaki rotation
   publish_runs_per_day: 5       # API channel: pins din bhar mein itne slots mein jayenge
   min_days_between_same_listing: 2
-  default_board: "Etsy Finds"
-  board_rules:                  # product ke keywords se board choose hota hai
-    - keywords: [necklace, earrings, bracelet, ring, jewelry]
-      board: "Handmade Jewelry Gifts"
-    - keywords: [wedding, bridal, bridesmaid]
-      board: "Wedding Ideas"
+  default_board: "Website Templates"
+  board_rules: []               # e.g. - keywords: [fitness, gym]  board: "Fitness Website Templates"
   utm_campaign: etsy_engine
   use_sandbox: false
   analytics_lookback_days: 30
 
 site:
   enabled: true
-  base_url: ""                  # e.g. https://YOUR-GITHUB-USERNAME.github.io/etsy-pins
+  base_url: ""                  # khaali = SITE_REPO variable se apne aap
   title: ""
   link_target: landing          # RSS pins: landing page (safe) ya seedha etsy
-  pinterest_verify: ""          # Pinterest "claim website" ka meta tag content
+  pinterest_verify: "33e96db9036eb78906bf69e7ac1f4027"   # Pinterest "claim website" meta tag
   max_items_in_feed: 50
   keep_pin_images: 300
 

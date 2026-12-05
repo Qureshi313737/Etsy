@@ -169,6 +169,9 @@ def load_config(config_path: str | os.PathLike | None = None, demo: bool = False
             user_cfg = yaml.safe_load(fh) or {}
     data = deep_merge(DEFAULTS, user_cfg)
     secrets = {k: os.environ.get(k, "") for k in SECRET_KEYS}
+    # the daily workflow derives the pins-site address from the SITE_REPO variable
+    if os.environ.get("SITE_BASE_URL") and not data["site"].get("base_url"):
+        data["site"]["base_url"] = os.environ["SITE_BASE_URL"].rstrip("/")
     if demo:
         # Demo mode never touches real accounts and keeps its files separate.
         secrets = {k: "" for k in SECRET_KEYS}
