@@ -4,7 +4,7 @@
 | Metric | Value |
 |---|---|
 | Active listings | 9 |
-| Views (30 din) *(estimate)* | 43 |
+| Views (30 din) *(estimate)* | 47 |
 | Sales (7 din) | 0 (- vs pichhla hafta) |
 | Revenue (7 din) | $0.00 (-) |
 | Revenue (30 din) | $0.00 |
@@ -23,46 +23,45 @@
 | 0 | 0 | 0 | 0.00% | 96/100 |
 
 ### 🔍 Market analysis (Etsy search, live)
-- **"animated"** - 278,359 competing listings, median price $8.25
-- **"ecommerce template"** - 12,928 competing listings, median price $30.00
-- **"business template"** - 451,220 competing listings, median price $11.25
-- 💰 Aapka price $759.00 competitors ke top 15% mein hai (median $12.99). Ya to price $39.00 ke paas lao, ya photos/description mein premium value clearly dikhao.
-- Top competitor tags: `business template, business templates, ecommerce template, shopify template, shopify theme, website template, twitch overlay, small business, canva template, business planner, digital download, invoice template`
-- Aapke paas missing: `business templates, shopify template, shopify theme, twitch overlay, canva template, business planner, invoice template, animated emote, twitch emotes, animated overlay`
+- **"animated"** - 278,325 competing listings, median price $8.50
+- **"ecommerce template"** - 12,938 competing listings, median price $30.00
+- **"business template"** - 451,354 competing listings, median price $12.49
+- 💰 Aapka price $759.00 competitors ke top 15% mein hai (median $15.00). Ya to price $39.95 ke paas lao, ya photos/description mein premium value clearly dikhao.
+- Top competitor tags: `business template, business templates, ecommerce template, shopify template, website template, twitch overlay, digital download, business planner, small business, shopify theme, stream overlay, invoice template`
+- Aapke paas missing: `business templates, shopify template, twitch overlay, business planner, shopify theme, stream overlay, invoice template, animated emote, canva template, vtuber overlay`
 - Best-performing competitors:
   - [Digital Business Planner, Business Template, Small Business Planner…](https://www.etsy.com/listing/1774093834/digital-business-planner-business) - $3.96, 1950 favorites
-  - [Cleaning Business Template Bundle Google Sheets, House Cleaning…](https://www.etsy.com/listing/4311063860/cleaning-business-template-bundle-google) - $17.52, 485 favorites
-  - [Wix Theme Boutique Website Template Wix Ecommerce Template Fashion…](https://www.etsy.com/listing/1684115060/website-template-ecommerce-wix-website) - $130.00, 211 favorites
+  - [Animated Wedding Invitation Video, Ivory Envelope, Wax Seal, RSVP QR…](https://www.etsy.com/listing/4571441833/digital-wedding-invite-animated-video) - $13.90, 548 favorites
+  - [1400+ Animated and Static Emotes Mega Pack for Twitch, Kick, YouTube…](https://www.etsy.com/listing/1747029195/1400-animated-and-static-emotes-mega) - $487.50, 420 favorites
 
 ### ✍️ SEO upgrade (suggestion - suggest-only mode (seo.auto_apply: false))
 **Old title:** Animated E-Commerce Website Template | Multi-Category Online Store HTML Template | Editable Colors | Digital Download
 
-**New title:** `Ecommerce Website Template, Animated Online Store HTML Template, Responsive Shop Website Design, Editable Digital Download`
+**New title:** `Ecommerce Website Template, Online Store HTML Template, Animated Shop Theme, Editable Web Design, Small Business Digital Download`
 
 **New 13 tags (copy-paste):**
 ```
-ecommerce template, website template, online store html, html shop template, animated website, ecommerce website, responsive website, storefront template, small business site, boutique website, digital download, web design template, html site template
+ecommerce template, website template, online store html, html website theme, shopify alternative, animated website, business template, responsive website, web design template, boutique website, digital storefront, editable web theme, digital download
 ```
-Added: online store html, html shop template, ecommerce website, responsive website, storefront template, small business site, boutique website, web design template, html site template · Removed: store template, html template, shop website, online store, small business, website design, no code website, business template, responsive site
+Added: online store html, html website theme, shopify alternative, responsive website, web design template, boutique website, digital storefront, editable web theme · Removed: store template, html template, shop website, online store, small business, website design, no code website, responsive site
 
 **Description ki shuruaat (first 160 chars Google/Etsy dono padhte hain):**
-> Launch your brand with this animated ecommerce website template, built as a responsive single-file HTML online store that is fully customizable in minutes. Designed for modern online shops, this digital download includes interactive category cards, a working cart drawer, and quick-view popups. Customize colors easily with CSS variables to create a unique storefront without complex build tools.
-- _Placed the high-intent search phrase 'Ecommerce Website Template' right at the beginning of the title for maximum Etsy search algorithm indexing._
-- _Replaced generic one-word tags with exact-match 2-3 word queries used by business owners searching for turnkey web code._
-- _Front-loaded the main keyword within the first 160 characters of the description for immediate buyer clarity and search snippet optimization._
+> Launch your shop with this animated ecommerce website template, crafted as a clean single-file HTML online store. Easily edit brand colors, category cards, and product grids without needing complex build tools. Includes a working cart drawer, review carousel, and fully responsive layouts for mobile and desktop.
+- _Moved high-intent buyer keyword 'Ecommerce Website Template' to the front of the title to maximize Etsy search placement._
+- _Replaced overly generic single-word tags with competitive 2-3 word long-tail terms such as 'online store html' and 'digital storefront'._
+- _Front-loaded the primary search query within the first 160 characters of the listing description to aid search algorithm parsing._
 
 ### ✅ Aapke liye to-do (jo API se nahi ho sakta)
-- [ ] Add a prominent link to a live browser demo in the listing images and description so buyers can test animations and responsiveness before buying.
-- [ ] Re-evaluate pricing strategy: $759 is in the 95th percentile against an Etsy median of $12.99; consider aligning the price with typical template rates or explicitly detailing extended commercial developer rights to justify the premium tier.
-- [ ] Include a short 15-second video walkthrough showing how easily colors change in the CSS root variables and demonstrating the cart drawer interaction.
-- [ ] Provide a clear graphic in the listing gallery illustrating that this is an instant digital download file requiring no physical shipping.
+- [ ] Verify pricing accuracy: $759.00 places this listing in the 95th percentile against an Etsy category median of $15.00, which severely limits impulse conversions unless repositioned as a custom turnkey service.
+- [ ] Add a clickable live demo link in the listing description and link in shop announcement so buyers can interact with the animations and cart drawer before purchasing.
+- [ ] Include a video listing slide demonstrating how quickly a user can edit colors in the CSS block and change sample category cards.
 - [ ] 7 photos - 8-10 tak le jao
 
 ### 📣 Free social posts (copy-paste)
-- **Instagram:** Ready to launch your online shop without dealing with heavy frameworks? 💻 Our animated HTML e-commerce template gives you a self-contained storefront with interactive categories, a cart drawer, and customizable CSS colors. Tap the link in bio to download and launch today!
-- **Facebook:** Looking for a clean, professional web storefront you truly own? This single-file animated HTML ecommerce template includes product grids, quick-view popups, and full mobile responsiveness. Check out the link below to view the features and start customizing your brand site.
-- **TikTok/Reels hook:** Stop paying monthly website platform fees when you can launch your own store with a single HTML file.
-- **Reddit title** (sirf allowed subreddits mein, self-promo rules padh ke): Built a self-contained single-file HTML/CSS/JS ecommerce storefront template with quick-view and cart drawer - feedback welcome
+- **Instagram:** Looking for a clean, animated online storefront without the headaches of complex build systems? COMMONS is a single-file HTML ecommerce template featuring a responsive layout, working cart drawer, and customizable color palette. Tap the link in bio to inspect the live preview and download your copy.
+- **Facebook:** Launch your independent online store with COMMONS, an animated HTML website template built for entrepreneurs. It features 7 ready-made category sections, quick-view popups, and simple CSS color customization in one lightweight file. Check out the link below to get started today.
+- **TikTok/Reels hook:** Here is how to set up an animated online store with zero build tools using just one HTML file.
+- **Reddit title** (sirf allowed subreddits mein, self-promo rules padh ke): Created a single-file HTML/CSS/JS multi-category ecommerce template with an animated hero and cart drawer
 _Copy source: gemini_
 
 ## 📌 Pinterest (10 pins, channel: `rss`)
