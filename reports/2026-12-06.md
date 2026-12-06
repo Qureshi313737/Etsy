@@ -23,45 +23,43 @@
 | 0 | 0 | 0 | 0.00% | 100/100 |
 
 ### 🔍 Market analysis (Etsy search, live)
-- **"real estate website template"** - 1,332 competing listings, median price ₹2,927.94
-- **"real estate template"** - 64,282 competing listings, median price ₹930.98
+- **"real estate website template"** - 1,332 competing listings, median price ₹3,063.43
+- **"real estate template"** - 64,311 competing listings, median price ₹930.98
 - **"home listing website"** - 575 competing listings, median price ₹2,065.82
-- 💰 Aapka price ₹692 (~$7.43) market ke saste side par hai (median ₹1,860 (~$19.98)). Agar photos/quality strong hain to ₹778 (~$8.36) se ₹1,860 (~$19.98) ke beech test karke margin badhao.
+- 💰 Aapka price ₹692 (~$7.43) market ke saste side par hai (median ₹1,861 (~$19.99)). Agar photos/quality strong hain to ₹809 (~$8.69) se ₹1,861 (~$19.99) ke beech test karke margin badhao.
 - Top competitor tags: `real estate template, real estate agent, real estate website, realtor website, realtor marketing, real estate, website template, canva template, realtor template, property website, canva website, real estate canva`
 - Aapke paas missing: `real estate agent, real estate website, realtor marketing, real estate, website template, canva template, realtor template, property website, canva website, real estate canva`
 - Best-performing competitors:
   - [Real Estate Templates Canva, Real Estate Marketing, The Largest…](https://www.etsy.com/listing/1351279330/2025-premium-unique-real-estate) - ₹5,585.89, 6762 favorites
-  - [Real Estate Templates Bundle, Realtor Templates, Real Estate…](https://www.etsy.com/listing/4332365981/real-estate-templates-bundle-realtor) - ₹4,599.05, 537 favorites
+  - [Real Estate Templates Bundle, Realtor Templates, Real Estate…](https://www.etsy.com/listing/4332365981/real-estate-templates-bundle-realtor) - ₹4,599.05, 538 favorites
   - [Real Estate Buyer Guide, New Home Construction Guide, Real Estate…](https://www.etsy.com/listing/1043513350/real-estate-buyer-guide-new-home) - ₹1,395.54, 349 favorites
 
 ### ✍️ SEO upgrade (suggestion - suggest-only mode (seo.auto_apply: false))
 **Old title:** Real Estate Website Template, Animated Property Listings HTML, Mortgage Calculator & 3D Room Tour, Realtor Agency Site, Solara
 
-**New title:** `Real Estate Website Template, Animated Property Listings HTML, Mortgage Calculator & 3D Room Tour, Realtor Agency Site`
+**New title:** `Real Estate Website Template, Animated Property Listings HTML, Mortgage Calculator, Realtor Agency Site`
 
 **New 13 tags (copy-paste):**
 ```
-real estate template, realtor website, real estate website, property listings, mortgage calculator, 3d room tour, real estate agency, home listing site, realtor html, single html website, luxury property site, property agent site, real estate branding
+real estate template, realtor website, property listings, mortgage calculator, real estate agency, single html website, luxury property site, property agent site, home listing website, realtor html, 3d room tour, project tracker site, buy rent property
 ```
-Added: real estate website, home listing site, real estate branding · Removed: home listing website, project tracker site, buy rent property
 
 **Description ki shuruaat (first 160 chars Google/Etsy dono padhte hain):**
-> Upgrade your business with a real estate website template featuring animated property listings, a live mortgage calculator, and an interactive 3D room tour.
-- _Optimized Etsy title by front-loading top search keywords like 'Real Estate Website Template' and 'Animated Property Listings HTML'._
-- _Integrated high-performing competitor tags while maintaining Etsy's 13-tag limit and 20-character maximum per tag constraint._
-- _Ensured first 160 characters of the description intro contain the main search phrase for better click-through and search indexing._
+> Upgrade your business with a real estate website template featuring animated property listings, an interactive mortgage calculator, and a 3D room tour in one HTML file.
+- _Prioritized top-performing search phrases like real estate website template at the very beginning of the title._
+- _Optimized Etsy tags to capture exact long-tail terms with zero repeats while keeping all under the 20-character limit._
+- _Crafted a natural, reader-friendly title and description without keyword stuffing or excessive capitalization._
 
 ### ✅ Aapke liye to-do (jo API se nahi ho sakta)
-- [ ] Add a clear setup guide or instructions in the listing description to reassure buyers of the ease of use of the single HTML file.
-- [ ] Consider showcasing a live demo link (if platform permits) so buyers can interact with the 3D room tour and mortgage calculator before purchasing.
-- [ ] Include multiple thumbnail images highlighting different sections of the template, such as the agent directory, project tracker, and mobile responsiveness.
-- [ ] Highlight the digital nature and instant download aspect clearly in the graphics so buyers know they get immediate access.
+- [ ] Add a short video preview showing the animated sunrise hero and the CSS 3D room tour in action.
+- [ ] Include a clear step-by-step instruction guide in the listing description on how to edit the single HTML file.
+- [ ] Highlight the exact file technologies included (HTML5, CSS3, JS) so web-savvy buyers know what to expect.
 
 ### 📣 Free social posts (copy-paste)
-- **Instagram:** Looking to upgrade your online presence? Check out our Solara real estate website template featuring animated property listings, a live mortgage calculator, and a 3D room tour! Link in bio to shop. #RealEstateWebsite #RealtorTemplate #PropertyListing #WebDesign
-- **Facebook:** Build a stunning realtor agency site in minutes with our self-contained HTML real estate website template. Includes animated listings, mortgage calculator, and 3D room tours. Visit our shop to get started today!
-- **TikTok/Reels hook:** POV: You just found the ultimate real estate website template with a built-in 3D room tour and mortgage calculator!
-- **Reddit title** (sirf allowed subreddits mein, self-promo rules padh ke): Created a self-contained HTML real estate website template with animated property listings and a 3D room tour
+- **Instagram:** Looking to upgrade your online presence? Check out this complete real estate website template featuring animated listings, a mortgage calculator, and a 3D room tour in a single HTML file. Link in bio to shop! #RealEstateWebsite #RealtorTemplate #WebDesign
+- **Facebook:** Build your realtor agency site in minutes with our Solara real estate website template. Includes animated property listings, a live mortgage calculator, and interactive room tours. Grab yours today!
+- **TikTok/Reels hook:** How to build a stunning realtor website using a single HTML file with animated property listings...
+- **Reddit title** (sirf allowed subreddits mein, self-promo rules padh ke): Released a self-contained HTML real estate website template with animated listings and a mortgage calculator
 _Copy source: gemini_
 
 ## 📌 Pinterest (10 pins, channel: `rss`)
