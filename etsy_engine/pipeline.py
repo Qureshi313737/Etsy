@@ -76,7 +76,7 @@ def setup_warnings(cfg: Config, clients: Clients, channel: str) -> list[str]:
 def market_pulse(db: Database, source, cfg: Config, run_date: str, metrics: list, shop_id: int | None) -> list[dict]:
     every = int(cfg.get("market.shop_scan_every_days", 7))
     last = db.kv_get("last_market_pulse")
-    if db.kv_get("pulse_version") != 2:  # currency-aware pulse: refresh once right away
+    if db.kv_get("pulse_version") != 3:  # currency-aware pulse: refresh once right away
         last = None
     if not cfg.get("market.enabled", True) or (last and last > days_ago_str(every, run_date)):
         return []
@@ -107,7 +107,7 @@ def market_pulse(db: Database, source, cfg: Config, run_date: str, metrics: list
                     "title": m.listing["title"],
                     "competitor_change": res["count"] - prev["competitor_count"] if prev else None})
     db.kv_set("last_market_pulse", run_date)
-    db.kv_set("pulse_version", 2)
+    db.kv_set("pulse_version", 3)
     return out
 
 

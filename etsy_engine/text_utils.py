@@ -32,7 +32,8 @@ def ngrams(tokens: list[str], n: int) -> list[str]:
 
 def title_phrases(title: str) -> list[str]:
     """Etsy titles are usually 'phrase, phrase | phrase' - split on separators."""
-    parts = re.split(r"[,|\-–—:/]+", title or "")
+    # split on separators, but keep hyphenated words like "E-Commerce" together
+    parts = re.split(r"\s+[-–—]+\s+|[,|:/–—]+", title or "")
     return [p.strip() for p in parts if p.strip()]
 
 
