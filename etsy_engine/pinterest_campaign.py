@@ -23,7 +23,7 @@ from .copywriter import quick_pins
 from .db import Database, days_ago_str
 from .http import ApiError
 from .pin_designer import TEMPLATES, ImageFetcher, render_recipe
-from .text_utils import keywords, slugify
+from .text_utils import keywords
 
 log = logging.getLogger(__name__)
 
@@ -66,7 +66,8 @@ def utm_link(url: str, cfg: Config, content: str) -> str:
 
 def landing_url(cfg: Config, listing: dict) -> str:
     base = (cfg.get("site.base_url") or "").rstrip("/")
-    return f"{base}/p/{slugify(listing['title'])}-{listing['listing_id']}.html" if base else ""
+    # stable address: never changes when the title changes, so old pins keep working
+    return f"{base}/p/{listing['listing_id']}.html" if base else ""
 
 
 def slots_per_day(cfg: Config) -> int:

@@ -52,7 +52,24 @@ def _page(title: str, body: str, cfg: Config, head_extra: str = "") -> str:
 
 
 def listing_page_name(listing: dict) -> str:
+    return f"{listing['listing_id']}.html"
+
+
+def legacy_page_name(listing: dict) -> str:
+    """Older pins linked to title-based pages; keep writing them so those links stay alive."""
     return f"{slugify(listing['title'])}-{listing['listing_id']}.html"
+
+
+NOT_FOUND_PAGE = """<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Redirecting...</title><script>
+(function () {
+  // Old or moved pin links (renamed site, changed titles): find the listing id and open its page.
+  var m = location.pathname.match(/(\\d{6,})(?:\\.html)?\\/?$/);
+  location.replace(m ? location.origin + "/p/" + m[1] + ".html" : location.origin + "/");
+})();
+</script></head><body><p>Redirecting... <a href="/">Open the shop</a></p></body></html>
+"""
 
 
 def _demo_images(site: Path, listings: list[dict], depth_prefix: str = "") -> list[dict]:
@@ -82,7 +99,7 @@ def build_site(db: Database, cfg: Config, run_date: str, listings: list[dict]) -
     (site / "pins").mkdir(parents=True, exist_ok=True)
     base = (cfg.get("site.base_url") or "").rstrip("/")
     shop = cfg.get("shop.name")
-    title = cfg.get("site.title") or f"{shop} - Handmade Finds"
+    title = cfg.get("site.title") or shop
 
     cards = []
     for l in listings:
@@ -108,12 +125,15 @@ def build_site(db: Database, cfg: Config, run_date: str, listings: list[dict]) -
                 f'<a class="btn" href="{esc(etsy)}">View &amp; buy on Etsy</a>'
                 f'<p class="desc">{esc(truncate(l.get("description", ""), 1200))}</p>'
                 f'<a class="btn" href="{esc(etsy)}">Shop on Etsy</a></div></div>')
-        (site / "p" / page).write_text(_page(l["title"], body, cfg, og), encoding="utf-8")
+        html = _page(l["title"], body, cfg, og)
+        (site / "p" / page).write_text(html, encoding="utf-8")
+        (site / "p" / legacy_page_name(l)).write_text(html, encoding="utf-8")
 
-    index_body = (f"<header><h1>{esc(title)}</h1><p>Every item ships from our Etsy shop.</p></header>"
+    index_body = (f"<header><h1>{esc(title)}</h1><p>Every item is available in our Etsy shop.</p></header>"
                   f'<div class="grid">{"".join(cards)}</div>')
     (site / "index.html").write_text(_page(title, index_body, cfg), encoding="utf-8")
     (site / ".nojekyll").write_text("", encoding="utf-8")
+    (site / "404.html").write_text(NOT_FOUND_PAGE, encoding="utf-8")
     (site / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {base}/sitemap.xml\n", encoding="utf-8")
     urls = [f"{base}/index.html"] + [f"{base}/p/{listing_page_name(l)}" for l in listings]
     (site / "sitemap.xml").write_text(
@@ -143,7 +163,7 @@ def build_feeds(db: Database, cfg: Config, site: Path) -> list[str]:
         entries = []
         for r in items:
             img = f"{base}/pins/{r['image_path']}"
-            link = r["landing_link"] if use_landing and r["landing_link"] else r["link"]
+            link = f"{base}/p/{r['listing_id']}.html" if use_landing and base else r["link"]
             size = (site / "pins" / r["image_path"]).stat().st_size
             posted = datetime.fromisoformat(r["run_date"]).replace(tzinfo=timezone.utc)
             entries.append(
