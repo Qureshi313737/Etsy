@@ -5,6 +5,7 @@ import html as html_lib
 import re
 from pathlib import Path
 
+from . import fx
 from .analysis import DIAGNOSIS_LABELS
 from .market import price_advice
 from .text_utils import truncate
@@ -45,7 +46,7 @@ def build_markdown(ctx: dict) -> str:
         m, pack, ins, prop, res = f["metrics"], f["pack"], f.get("insight") or {}, f["proposal"], f["seo_result"]
         l = m.listing
         L.append(f"## 🎯 Aaj ka focus product: {truncate(l['title'], 90)}")
-        L.append(f"[Etsy par dekho]({l['url']}) · Price {_money(l['price'], s)} · Weakness score **{m.score:.2f}**")
+        L.append(f"[Etsy par dekho]({l['url']}) · Price {fx.fmt_with_usd(l['price'], l.get('currency', 'USD'))} · Weakness score **{m.score:.2f}**")
         L.append("")
         L.append(f"**Diagnosis:** {DIAGNOSIS_LABELS[m.diagnosis]}")
         for r in m.reasons:
@@ -146,13 +147,26 @@ def build_markdown(ctx: dict) -> str:
         L.append("")
 
     if ctx.get("pulse"):
-        L.append("## 🌍 Weekly market pulse")
-        L.append("| Product keyword | Competitors | Median price | Aapka price position |")
-        L.append("|---|---|---|---|")
+        L.append("## 🌍 Weekly market pulse + price check")
+        L.append("Competitors ke prices aapki currency mein badle gaye hain (~$ = US buyers ko approx kitna dikhega).")
+        L.append("")
+        L.append("| Product keyword | Competitors | Market (25%-median-75%) | Aapka price | Suggestion |")
+        L.append("|---|---|---|---|---|")
         for p in ctx["pulse"]:
-            pos = f"{p['our_percentile']:.0%} competitors se mehenga" if p["our_percentile"] is not None else "-"
+            cur = p.get("currency", "USD")
             change = f" ({p['competitor_change']:+,})" if p.get("competitor_change") else ""
-            L.append(f"| {p['keyword']} | {p['competitors']:,}{change} | {_money(p['median_price'], s)} | {pos} |")
+            ours, med = p.get("our_price") or 0, p["median_price"]
+            p25, p75 = p.get("p25") or med, p.get("p75") or med
+            if not med:
+                tip = "-"
+            elif ours < p25:
+                tip = f"Sasta hai - {fx.fmt(p25, cur)} se {fx.fmt(med, cur)} test karo"
+            elif ours > p75:
+                tip = f"Mehenga hai - ~{fx.fmt(med, cur)} ya premium value dikhao"
+            else:
+                tip = "Theek range mein ✅"
+            L.append(f"| {p['keyword']} | {p['competitors']:,}{change} | {fx.fmt(p25, cur)} - {fx.fmt(med, cur)} - "
+                     f"{fx.fmt(p75, cur)} | {fx.fmt_with_usd(ours, cur)} | {tip} |")
         L.append("")
 
     L.append("## 🔻 Sabse weak 5 products")

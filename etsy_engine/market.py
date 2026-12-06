@@ -8,6 +8,7 @@ from collections import Counter
 from statistics import median
 
 from .config import Config
+from . import fx
 from .db import Database
 from .http import ApiError
 from .text_utils import clean_tag, keywords, phrase_counts, title_phrases
@@ -62,6 +63,10 @@ def analyze_market(source, listing: dict, cfg: Config, db: Database | None = Non
             continue
         comps = [r for r in res["results"]
                  if r["listing_id"] != listing["listing_id"] and (own_shop_id is None or r.get("shop_id") != own_shop_id)]
+        cur = listing.get("currency", "USD")
+        for c in comps:  # competitors price in their own currency -> express in ours
+            c["price"] = round(fx.convert(c["price"], c.get("currency", "USD"), cur), 2)
+            c["currency"] = cur
         kw_prices = [c["price"] for c in comps if c["price"] > 0]
         per_keyword.append({
             "keyword": kw, "competitors": res["count"],
@@ -91,6 +96,7 @@ def analyze_market(source, listing: dict, cfg: Config, db: Database | None = Non
         "max": round(max(prices), 2) if prices else 0.0,
         "ours": our_price,
         "our_percentile": round(sum(1 for p in prices if p < our_price) / len(prices), 2) if prices else None,
+        "currency": listing.get("currency", "USD"),
     }
     top_tags = [(t, round(s, 1)) for t, s in tag_scores.most_common(40)]
     missing = [t for t, _ in top_tags if t not in our_tags][:15]
@@ -126,21 +132,23 @@ def analyze_market(source, listing: dict, cfg: Config, db: Database | None = Non
     return insight
 
 
-def price_advice(insight: dict, symbol: str = "$") -> str | None:
+def price_advice(insight: dict, symbol: str | None = None) -> str | None:
     p = insight.get("price") or {}
     if not p.get("median") or p.get("our_percentile") is None:
         return None
+    cur = p.get("currency", "USD")
+    f = lambda v: fx.fmt_with_usd(v, cur)  # noqa: E731
     ours, med = p["ours"], p["median"]
     if p["our_percentile"] >= 0.85:
-        return (f"Aapka price {symbol}{ours:.2f} competitors ke top 15% mein hai (median {symbol}{med:.2f}). "
-                f"Ya to price {symbol}{p['p75']:.2f} ke paas lao, ya photos/description mein premium value clearly dikhao.")
+        return (f"Aapka price {f(ours)} competitors ke top 15% mein hai (median {f(med)}). "
+                f"Ya to price {f(p['p75'])} ke paas lao, ya photos/description mein premium value clearly dikhao.")
     if p["our_percentile"] <= 0.10:
-        return (f"Aapka price {symbol}{ours:.2f} market ke sabse saste 10% mein hai (median {symbol}{med:.2f}). "
-                f"Bahut sasta price quality par shak paida karta hai - {symbol}{p['p25']:.2f}-{symbol}{med:.2f} test karo.")
+        return (f"Aapka price {f(ours)} market ke sabse saste 10% mein hai (median {f(med)}). "
+                f"Bahut sasta price quality par shak paida karta hai - {f(p['p25'])} se {f(med)} ke beech test karo.")
     if p["our_percentile"] < 0.25:
-        return (f"Aapka price {symbol}{ours:.2f} market ke saste side par hai (median {symbol}{med:.2f}). "
-                f"Agar photos/quality strong hain to {symbol}{p['p25']:.2f}-{symbol}{med:.2f} test karke margin badhao.")
+        return (f"Aapka price {f(ours)} market ke saste side par hai (median {f(med)}). "
+                f"Agar photos/quality strong hain to {f(p['p25'])} se {f(med)} ke beech test karke margin badhao.")
     if p["our_percentile"] > 0.75:
-        return (f"Aapka price {symbol}{ours:.2f} mehenge side par hai (median {symbol}{med:.2f}) - "
-                f"listing mein premium value (material, size, packaging, personalization) clearly dikhao.")
-    return f"Price {symbol}{ours:.2f} market range mein hai (25%-75%: {symbol}{p['p25']:.2f}-{symbol}{p['p75']:.2f})."
+        return (f"Aapka price {f(ours)} mehenge side par hai (median {f(med)}) - "
+                f"listing mein premium value (features, pages, support) clearly dikhao.")
+    return f"Price {f(ours)} market range mein hai (25%-75%: {f(p['p25'])} - {f(p['p75'])})."

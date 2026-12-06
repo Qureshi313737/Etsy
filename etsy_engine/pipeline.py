@@ -8,7 +8,7 @@ from dataclasses import dataclass
 from datetime import date, datetime, timezone
 from typing import Any
 
-from . import analysis, bandit
+from . import analysis, bandit, fx
 from .config import Config
 from .copywriter import HEADLINE_STYLES, build_content_pack
 from .db import Database, days_ago_str
@@ -76,6 +76,8 @@ def setup_warnings(cfg: Config, clients: Clients, channel: str) -> list[str]:
 def market_pulse(db: Database, source, cfg: Config, run_date: str, metrics: list, shop_id: int | None) -> list[dict]:
     every = int(cfg.get("market.shop_scan_every_days", 7))
     last = db.kv_get("last_market_pulse")
+    if db.kv_get("pulse_version") != 2:  # currency-aware pulse: refresh once right away
+        last = None
     if not cfg.get("market.enabled", True) or (last and last > days_ago_str(every, run_date)):
         return []
     out = []
@@ -90,15 +92,22 @@ def market_pulse(db: Database, source, cfg: Config, run_date: str, metrics: list
         except ApiError as exc:
             log.warning("Market pulse search failed: %s", exc)
             break
-        prices = sorted(r["price"] for r in res["results"] if r["price"] > 0 and r.get("shop_id") != shop_id)
+        cur = m.listing.get("currency", "USD")
+        prices = sorted(fx.convert(r["price"], r.get("currency", "USD"), cur)
+                        for r in res["results"] if r["price"] > 0 and r.get("shop_id") != shop_id)
         med = prices[len(prices) // 2] if prices else 0.0
+        p25 = prices[len(prices) // 4] if prices else 0.0
+        p75 = prices[(len(prices) * 3) // 4] if prices else 0.0
         pct = sum(1 for p in prices if p < m.listing["price"]) / len(prices) if prices else None
         db.execute("""INSERT OR REPLACE INTO market_snapshots(snap_date, listing_id, keyword, competitor_count,
                       median_price, our_price_percentile) VALUES(?,?,?,?,?,?)""",
                    (run_date, m.listing_id, kws[0], res["count"], med, pct))
         out.append({"keyword": kws[0], "competitors": res["count"], "median_price": med, "our_percentile": pct,
+                    "currency": cur, "our_price": m.listing["price"], "p25": p25, "p75": p75,
+                    "title": m.listing["title"],
                     "competitor_change": res["count"] - prev["competitor_count"] if prev else None})
     db.kv_set("last_market_pulse", run_date)
+    db.kv_set("pulse_version", 2)
     return out
 
 
@@ -152,7 +161,10 @@ def run_daily(cfg: Config, clients: Clients | None = None, now: datetime | None 
     n_focus_pins = max(1, min(6, round(pins_per_day * float(cfg.get("pinterest.focus_share", 0.5)))
                               // max(len(focus), 1)))
     style_stats = bandit.arm_stats(db, "headline_style")
-    symbol = cfg.get("shop.currency_symbol", "$")
+    shop_currency = max(({m.listing.get("currency", "USD") for m in metrics}),
+                        key=lambda c: sum(1 for m in metrics if m.listing.get("currency", "USD") == c))
+    symbol = fx.symbol(shop_currency) if cfg.get("shop.currency_symbol", "auto") in ("auto", "", None) \
+        else cfg.get("shop.currency_symbol")
     focus_out = []
     for m in focus:
         insight = None
@@ -189,7 +201,7 @@ def run_daily(cfg: Config, clients: Clients | None = None, now: datetime | None 
     # 6. learn + report ---------------------------------------------------------------
     pulse = market_pulse(db, clients.etsy, cfg, run_date, metrics, shop_id)
     ctx = {
-        "run_date": run_date, "shop_name": cfg.get("shop.name"), "symbol": symbol, "demo": cfg.demo,
+        "run_date": run_date, "shop_name": cfg.get("shop.name"), "symbol": symbol, "currency": shop_currency, "demo": cfg.demo,
         "kpis": kpis, "metrics": metrics, "focus": focus_out, "pins": pins, "channel": channel,
         "publish": publish, "csv_path": str(csv_path.relative_to(cfg.root)) if csv_path else None,
         "uplift": analysis.measure_uplift(db, cfg, run_date), "leaderboard": bandit.leaderboard(db),

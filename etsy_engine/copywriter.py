@@ -10,6 +10,7 @@ import logging
 import math
 from datetime import date
 
+from . import fx
 from .analysis import APPEAL, CONVERSION, TRAFFIC, ListingMetrics
 from .text_utils import (TAGS_PER_LISTING, clean_tag, clean_tags, clean_title, keywords, short_name,
                          title_phrases, truncate)
@@ -137,7 +138,9 @@ def rule_description_intro(listing: dict, primary: str, season: dict) -> str:
 
 def rule_pins(listing: dict, primary: str, season: dict, n: int, symbol: str, styles: list[str]) -> list[dict]:
     name = short_name(listing.get("title", ""))
-    price = float(listing.get("price") or 0)
+    # pins are seen mostly by US shoppers: quote the price in (approximate) dollars
+    price = fx.usd_price(listing)
+    symbol = "$"
     nice_price = math.ceil(price / 5) * 5 if price else 0
     kw = _title_case(primary)
     if is_digital(listing):
@@ -243,7 +246,7 @@ def _llm_prompt(listing: dict, m: ListingMetrics, insight: dict | None, season: 
     data = {
         "listing": {
             "title": listing.get("title"), "tags": listing.get("tags"),
-            "materials": listing.get("materials"), "price": f"{symbol}{listing.get('price')}",
+            "materials": listing.get("materials"), "price": fx.fmt_with_usd(float(listing.get("price") or 0), listing.get("currency", "USD")),
             "description_start": truncate(listing.get("description", ""), 700),
         },
         "performance": {"diagnosis": m.diagnosis, "reasons": m.reasons},

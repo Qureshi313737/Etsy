@@ -11,6 +11,7 @@ from email.utils import format_datetime
 from pathlib import Path
 from xml.sax.saxutils import escape as xml_escape
 
+from . import fx
 from .config import Config
 from .db import Database
 from .pinterest_campaign import utm_link
@@ -79,7 +80,6 @@ def build_site(db: Database, cfg: Config, run_date: str, listings: list[dict]) -
     (site / "pins").mkdir(parents=True, exist_ok=True)
     base = (cfg.get("site.base_url") or "").rstrip("/")
     shop = cfg.get("shop.name")
-    symbol = cfg.get("shop.currency_symbol", "$")
     title = cfg.get("site.title") or f"{shop} - Handmade Finds"
 
     cards = []
@@ -89,7 +89,7 @@ def build_site(db: Database, cfg: Config, run_date: str, listings: list[dict]) -
         etsy = utm_link(l["url"], cfg, "site")
         cards.append(
             f'<a class="card" href="p/{page}"><img loading="lazy" src="{esc(img)}" alt="{esc(short_name(l["title"]))}">'
-            f'<div><h2>{esc(truncate(l["title"], 70))}</h2><span class="price">{symbol}{l["price"]:.2f}</span></div></a>')
+            f'<div><h2>{esc(truncate(l["title"], 70))}</h2><span class="price">{esc(fx.fmt(l["price"], l.get("currency", "USD")))}</span></div></a>')
         rel = [u if u.startswith("http") else f"../{u}" for u in (l.get("image_urls") or [""])]
         hero = rel[0]
         thumbs = "".join(f'<img loading="lazy" src="{esc(u)}" alt="">' for u in rel[1:7])
@@ -102,7 +102,7 @@ def build_site(db: Database, cfg: Config, run_date: str, listings: list[dict]) -
               f'<link rel="canonical" href="{esc(l["url"])}">')
         body = (f'<header><p><a href="../index.html">&larr; {esc(shop)}</a></p></header><div class="wrap">'
                 f'<div><img class="hero" src="{esc(hero)}" alt="{esc(l["title"])}"><div class="thumbs">{thumbs}</div></div>'
-                f'<div><h1>{esc(l["title"])}</h1><p class="price">{symbol}{l["price"]:.2f}</p>'
+                f'<div><h1>{esc(l["title"])}</h1><p class="price">{esc(fx.fmt_with_usd(l["price"], l.get("currency", "USD")))}</p>'
                 f'<a class="btn" href="{esc(etsy)}">View &amp; buy on Etsy</a>'
                 f'<p class="desc">{esc(truncate(l.get("description", ""), 1200))}</p>'
                 f'<a class="btn" href="{esc(etsy)}">Shop on Etsy</a></div></div>')

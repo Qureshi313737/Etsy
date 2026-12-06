@@ -2,7 +2,7 @@
 
 shop:
   name: "CodexaUS"          # apni shop ka naam
-  currency_symbol: "$"
+  currency_symbol: auto         # auto = Etsy listing ki currency (₹ / $)
   brand_color: "#F1641E"        # pins aur site ka accent colour
   cta_text: "Shop on Etsy"      # pin par button text
 

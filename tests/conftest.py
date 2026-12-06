@@ -7,6 +7,9 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from etsy_engine.config import load_config  # noqa: E402
 from etsy_engine.db import Database  # noqa: E402
+from etsy_engine import fx  # noqa: E402
+
+fx.set_rates(fx.FALLBACK_RATES)  # tests never call the live rate service
 
 
 @pytest.fixture

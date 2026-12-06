@@ -250,3 +250,25 @@ def test_gemini_falls_back_to_lite_model_when_busy(cfg, monkeypatch):
     llm._gemini_call = fake_call
     assert llm.generate_json("s", "p") == {"ok": True}
     assert tried == ["gemini-flash-latest", "gemini-flash-lite-latest"]
+
+
+def test_inr_shop_compared_in_rupees_against_usd_competitors(cfg):
+    from etsy_engine import fx
+    from etsy_engine.market import analyze_market, price_advice
+
+    class Src:
+        def search_active_listings(self, kw, limit=100):
+            res = [{"listing_id": i, "shop_id": i, "title": "Website Template, Landing Page", "price": p,
+                    "currency": "USD", "tags": ["website template"], "num_favorers": 5, "url": "u"}
+                   for i, p in enumerate([20, 30, 40, 50, 60, 70, 80, 90], start=10)]
+            return {"count": 8, "results": res}
+
+    listing = {"listing_id": 1, "title": "Real Estate Website Template, HTML", "tags": ["website template"],
+               "price": 692.0, "currency": "INR"}
+    ins = analyze_market(Src(), listing, cfg)
+    assert ins["price"]["currency"] == "INR"
+    assert ins["price"]["median"] > 3000          # $55 median shown in rupees, not dollars
+    assert ins["price"]["our_percentile"] == 0.0  # ₹692 (~$8) is the cheapest, not "top 15%"
+    adv = price_advice(ins)
+    assert "₹692" in adv and "~$8" in adv
+    assert fx.fmt_with_usd(692, "INR").startswith("₹692 (~$8.")

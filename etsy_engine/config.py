@@ -14,7 +14,7 @@ ROOT = Path(__file__).resolve().parent.parent
 DEFAULTS: dict[str, Any] = {
     "shop": {
         "name": "My Etsy Shop",
-        "currency_symbol": "$",
+        "currency_symbol": "auto",
         "brand_color": "#F1641E",
         "cta_text": "Shop on Etsy",
     },

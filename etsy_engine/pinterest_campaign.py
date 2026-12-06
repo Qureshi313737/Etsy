@@ -16,7 +16,7 @@ import urllib.parse
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
-from . import bandit
+from . import bandit, fx
 from .analysis import ListingMetrics
 from .config import Config
 from .copywriter import quick_pins
@@ -137,7 +137,7 @@ def plan_and_render(db: Database, cfg: Config, run_date: str, focus: list[tuple[
         recipe = {
             "template": template, "headline": copy["headline"], "subline": copy.get("subline", ""),
             "cta": cta, "accent": accent, "image_urls": ordered,
-            "price": f"{symbol}{listing['price']:.2f}" if listing.get("price") and template in ("banner", "split", "frame", "label") and copy.get("style") == "price" else "",
+            "price": fx.fmt(fx.usd_price(listing), "USD") if listing.get("price") and template in ("banner", "split", "frame", "label") and copy.get("style") == "price" else "",
         }
         filename = f"{run_date}-{listing['listing_id']}-{k}.jpg"
         try:
