@@ -116,3 +116,18 @@ def test_demo_api_channel_posts_first_slot(demo_cfg):
     posted = db.query("SELECT * FROM pin_queue WHERE run_date=? AND status='posted'", (TODAY,))
     assert len(posted) == 2 and len(clients.pinterest.created) == 2
     assert json.loads(posted[0]["recipe"])["template"]
+
+
+def test_site_tracks_new_and_removed_listings(demo_cfg):
+    from etsy_engine.site_builder import build_site
+
+    run_daily(demo_cfg, notify=False, now=at(6))
+    site = demo_cfg.path("site_dir")
+    db = Database(demo_cfg.path("db_file"))
+    listings = db.active_listings(TODAY)
+    new = {**listings[0], "listing_id": 777777, "title": "Brand New Landing Page Template"}
+    build_site(db, demo_cfg, TODAY, listings[1:] + [new])  # first listing deactivated, one new listing
+    assert (site / "p" / "777777.html").exists()
+    gone = listings[0]["listing_id"]
+    assert not list((site / "p").glob(f"*{gone}.html"))
+    assert f"p/{gone}.html" not in (site / "feed.xml").read_text()

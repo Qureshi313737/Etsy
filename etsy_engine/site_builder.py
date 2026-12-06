@@ -141,18 +141,32 @@ def build_site(db: Database, cfg: Config, run_date: str, listings: list[dict]) -
         + "".join(f"<url><loc>{xml_escape(u)}</loc><lastmod>{run_date}</lastmod></url>" for u in urls)
         + "</urlset>", encoding="utf-8")
 
-    feeds = build_feeds(db, cfg, site)
+    removed = remove_stale_pages(site / "p", listings)
+    feeds = build_feeds(db, cfg, site, {int(l["listing_id"]) for l in listings})
     pruned = prune_pins(cfg, site / "pins")
-    return {"pages": len(listings), "feeds": feeds, "pruned_images": pruned, "dir": str(site)}
+    return {"pages": len(listings), "removed_pages": removed, "feeds": feeds, "pruned_images": pruned, "dir": str(site)}
 
 
-def build_feeds(db: Database, cfg: Config, site: Path) -> list[str]:
+def remove_stale_pages(pages_dir: Path, listings: list[dict]) -> int:
+    """Sold-out / deactivated listings: drop their pages (the 404 page then sends visitors to the shop)."""
+    active = {str(l["listing_id"]) for l in listings}
+    removed = 0
+    for page in pages_dir.glob("*.html"):
+        lid = page.stem.rsplit("-", 1)[-1]
+        if lid.isdigit() and lid not in active:
+            page.unlink()
+            removed += 1
+    return removed
+
+
+def build_feeds(db: Database, cfg: Config, site: Path, active_ids: set[int] | None = None) -> list[str]:
     base = (cfg.get("site.base_url") or "").rstrip("/")
     limit = int(cfg.get("site.max_items_in_feed", 50))
     use_landing = cfg.get("site.link_target", "landing") == "landing"
     rows = db.query("SELECT * FROM pin_queue WHERE status IN ('feed','exported','queued','posted') "
                     "AND channel='rss' ORDER BY id DESC LIMIT ?", (limit * 5,))
-    rows = [r for r in rows if (site / "pins" / r["image_path"]).exists()]
+    rows = [r for r in rows if (site / "pins" / r["image_path"]).exists()
+            and (active_ids is None or int(r["listing_id"]) in active_ids)]
     boards: dict[str, list[dict]] = {}
     for r in rows:
         boards.setdefault(r["board"], []).append(r)
