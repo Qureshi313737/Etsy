@@ -23,8 +23,8 @@
 | 0 | 0 | 0 | 0.00% | 100/100 |
 
 ### 🔍 Market analysis (Etsy search, live)
-- **"real estate website template"** - 1,331 competing listings, median price ₹2,927.94
-- **"real estate template"** - 64,278 competing listings, median price ₹930.98
+- **"real estate website template"** - 1,332 competing listings, median price ₹2,927.94
+- **"real estate template"** - 64,282 competing listings, median price ₹930.98
 - **"home listing website"** - 575 competing listings, median price ₹2,065.82
 - 💰 Aapka price ₹692 (~$7.43) market ke saste side par hai (median ₹1,860 (~$19.98)). Agar photos/quality strong hain to ₹778 (~$8.36) se ₹1,860 (~$19.98) ke beech test karke margin badhao.
 - Top competitor tags: `real estate template, real estate agent, real estate website, realtor website, realtor marketing, real estate, website template, canva template, realtor template, property website, canva website, real estate canva`
@@ -37,31 +37,31 @@
 ### ✍️ SEO upgrade (suggestion - suggest-only mode (seo.auto_apply: false))
 **Old title:** Real Estate Website Template, Animated Property Listings HTML, Mortgage Calculator & 3D Room Tour, Realtor Agency Site, Solara
 
-**New title:** `Real Estate Website Template, Animated Property Listings HTML, Mortgage Calculator & 3D Room Tour, Realtor Agency Site`
+**New title:** `Real Estate Website Template, Realtor Agency Site with Mortgage Calculator, Animated Property Listings HTML Code, Solara Landing Page`
 
 **New 13 tags (copy-paste):**
 ```
-real estate template, realtor website, property listings, mortgage calculator, 3d room tour, real estate agency, home listing site, single html website, realtor html, property agent site, luxury property site, buy rent property, real estate website
+real estate template, realtor website, real estate website, property website, agent website, realtor marketing, html website, property listing, mortgage calculator, broker website, listing website, realtor template, real estate html
 ```
-Added: home listing site, real estate website · Removed: home listing website, project tracker site
+Added: real estate website, property website, agent website, realtor marketing, html website, property listing, broker website, listing website, realtor template, real estate html · Removed: property agent site, 3d room tour, real estate agency, home listing website, project tracker site, buy rent property, luxury property site, single html website, realtor html, property listings
 
 **Description ki shuruaat (first 160 chars Google/Etsy dono padhte hain):**
-> Upgrade your business with our real estate website template featuring animated property listings, a live mortgage calculator, and a 3D room tour in a single file.
-- _Optimized the Etsy title by placing the primary high-volume keyword 'Real Estate Website Template' first for maximum search visibility._
-- _Cleaned and curated exactly 13 unique, long-tail tags based on top competitor insights without repeating words._
-- _Ensured the description introduction front-loads the main keyword within the first 160 characters for SEO._
+> Looking for an animated real estate website template to showcase listings? Solara is a complete single-file HTML website equipped with a built-in mortgage calculator and 3D room tour. Instantly deploy a sleek property agency landing page that helps realtors stand out and convert leads.
+- _Front-loaded high-volume search term 'Real Estate Website Template' directly aligns with top competitor traffic drivers._
+- _Tags replace non-searched phrases like 'single html website' with high-intent keywords like 'agent website' and 'realtor marketing'._
+- _Description intro hits the primary search term in the first 50 characters to boost conversion and Google SEO snippet indexing._
 
 ### ✅ Aapke liye to-do (jo API se nahi ho sakta)
-- [ ] Add a clear preview link or video demonstration showing the live mortgage calculator and 3D room tour in action.
-- [ ] Explicitly state the exact technical requirements and how easy it is to deploy the single HTML file.
-- [ ] Use high-contrast mockup images that clearly display the responsive layout on both desktop and mobile screens.
-- [ ] Highlight the value of the self-contained HTML structure (no complex database setup required) in the listing details.
+- [ ] Add a live preview demo link or QR code to the listing images so real estate agents can interact directly with the 3D room tour and mortgage calculator before purchasing.
+- [ ] Include a visual infographic slide explaining 'How It Works' (Download file -> Open in browser / host on Netlify, Vercel, or cPanel -> Customize text).
+- [ ] Emphasize the 'zero recurring monthly subscription fees' benefit prominently in the first listing image to differentiate against Wix and Squarespace alternatives.
+- [ ] Specify editing requirements clearly (e.g., 'Edit with any free text editor like VS Code or Notepad') to reduce buyer hesitation around HTML code.
 
 ### 📣 Free social posts (copy-paste)
-- **Instagram:** Upgrade your online presence with our Solara real estate website template! Features animated property listings, a live mortgage calculator, and a 3D room tour in one self-contained file. Link in bio to get yours today! 🏡✨ #RealEstateWebsite #RealtorTemplate #WebDesign
-- **Facebook:** Looking for a professional website for your real estate agency? Check out our Solara template featuring animated property listings, mortgage calculator, and 3D room tours. Perfect for agents and brokers! Click to explore: [Link]
-- **TikTok/Reels hook:** How to upgrade your real estate website with animated listings and a 3D room tour using a single HTML file!
-- **Reddit title** (sirf allowed subreddits mein, self-promo rules padh ke): I built a self-contained real estate website template with animated listings, mortgage calculator, and 3D room tours
+- **Instagram:** Elevate your property listings with Solara ✨ A lightweight, fully responsive real estate website packed into a single HTML file. Includes an interactive mortgage calculator, CSS 3D room tour, and filterable listing grids. Tap the link in bio to preview and download today! 🏡💻
+- **Facebook:** Looking to upgrade your real estate marketing without costly monthly platform fees? Solara is an animated HTML real estate website template featuring mortgage calculators, progress trackers, and filterable property cards. Available as an instant download on Etsy—check the link in the comments!
+- **TikTok/Reels hook:** Stop paying monthly website builder fees for real estate listings—here is how one HTML file runs it all.
+- **Reddit title** (sirf allowed subreddits mein, self-promo rules padh ke): Built an all-in-one HTML real estate template with a CSS 3D tour & mortgage calculator for solo agents
 _Copy source: gemini_
 
 ## 📌 Pinterest (10 pins, channel: `rss`)
@@ -91,13 +91,13 @@ Competitors ke prices aapki currency mein badle gaye hain (~$ = US buyers ko app
 
 | Product keyword | Competitors | Market (25%-median-75%) | Aapka price | Suggestion |
 |---|---|---|---|---|
-| animated | 279,973 (+1,648) | ₹446 - ₹707 - ₹1,716 | ₹759 (~$8.15) | Theek range mein ✅ |
+| animated e-commerce website template | 77 | ₹2,295 - ₹3,930 - ₹7,448 | ₹759 (~$8.15) | Sasta hai - ₹2,295 se ₹3,930 test karo |
 | real estate website template | 1,332 (-3) | ₹1,209 - ₹3,258 - ₹8,714 | ₹692 (~$7.43) | Sasta hai - ₹1,209 se ₹3,258 test karo |
 | real estate marketplace website | 5 | ₹3,072 - ₹20,947 - ₹21,319 | ₹885 (~$9.51) | Sasta hai - ₹3,072 se ₹20,947 test karo |
 | gym website template html | 56 | ₹897 - ₹1,675 - ₹3,930 | ₹1,199 (~$12.88) | Theek range mein ✅ |
-| dark | 2,980,565 | ₹1,396 - ₹2,886 - ₹8,378 | ₹960 (~$10.31) | Sasta hai - ₹1,396 se ₹2,886 test karo |
+| dark e-commerce website template | 204 | ₹3,623 - ₹4,938 - ₹7,966 | ₹960 (~$10.31) | Sasta hai - ₹3,623 se ₹4,938 test karo |
 | fitness studio website template | 263 | ₹2,327 - ₹5,542 - ₹9,310 | ₹945 (~$10.15) | Sasta hai - ₹2,327 se ₹5,542 test karo |
-| fitness booking site | 55 | ₹2,192 - ₹5,946 - ₹13,020 | ₹1,768 (~$18.99) | Sasta hai - ₹2,192 se ₹5,946 test karo |
+| 7-page gym website template | 1 | ₹0 - ₹0 - ₹0 | ₹1,768 (~$18.99) | - |
 | interactive 3d heart anatomy | 2 | ₹3,723 - ₹3,723 - ₹3,723 | ₹1,199 (~$12.88) | Sasta hai - ₹3,723 se ₹3,723 test karo |
 | interactive 3d eye anatomy | 3 | ₹465 - ₹4,236 - ₹4,236 | ₹1,109 (~$11.91) | Theek range mein ✅ |
 
