@@ -41,8 +41,10 @@ footer{text-align:center;color:var(--muted);padding:24px;font-size:.85rem}
 
 def _page(title: str, body: str, cfg: Config, head_extra: str = "") -> str:
     css = CSS.replace("ACCENT", cfg.get("shop.brand_color", "#F1641E"))
-    verify = cfg.get("site.pinterest_verify", "")
-    verify_tag = f'<meta name="p:domain_verify" content="{esc(verify)}">' if verify else ""
+    verify = cfg.get("site.pinterest_verify", "") or []
+    codes = verify if isinstance(verify, list) else str(verify).replace(",", " ").split()
+    # Pinterest may hand out a new code on each claim attempt - publishing all of them is allowed
+    verify_tag = "".join(f'<meta name="p:domain_verify" content="{esc(c)}">' for c in codes if c)
     return f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(title)}</title>
 {verify_tag}{head_extra}<style>{css}</style></head><body>{body}

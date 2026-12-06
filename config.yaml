@@ -57,7 +57,9 @@ site:
   base_url: ""                  # khaali = SITE_REPO variable se apne aap
   title: ""
   link_target: landing          # RSS pins: landing page (safe) ya seedha etsy
-  pinterest_verify: "33e96db9036eb78906bf69e7ac1f4027"   # Pinterest "claim website" meta tag
+  pinterest_verify:             # Pinterest "claim website" codes (naya code mile to list mein jodo)
+    - "33e96db9036eb78906bf69e7ac1f4027"
+    - "1755c1df705b90604a11abe1d5865d1e"
   max_items_in_feed: 50
   keep_pin_images: 300
 
