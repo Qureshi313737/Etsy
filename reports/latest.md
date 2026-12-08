@@ -37,31 +37,27 @@
 ### ✍️ SEO upgrade (suggestion - suggest-only mode (seo.auto_apply: false))
 **Old title:** Real Estate Marketplace Website Template, Property Listing Site HTML with Login, Listing Wizard & EMI Calculator, PropConnect
 
-**New title:** `Real Estate Marketplace Website Template, Property Listing Site HTML with Login, EMI Calculator`
+**New title:** `Real Estate Marketplace Website, Property Listing Site HTML with Login, Listing Wizard & EMI Calculator, PropConnect, New Homes Website`
 
 **New 13 tags (copy-paste):**
 ```
-property marketplace, real estate html, property portal site, buy sell property, emi calculator site, owner dashboard site, single file website, property listing, real estate portal, realtor marketplace, animated realty site, login signup website, real estate design
+property marketplace, property listing, property website, real estate listings, apartment listing, real estate broker, new homes website, listing template, elementor template, one page website, property enquiry, personal property, real estate website
 ```
+Added: property website, real estate listings, apartment listing, real estate broker, new homes website, listing template, elementor template, one page website, property enquiry, personal property, real estate website · Removed: real estate html, property portal site, buy sell property, emi calculator site, owner dashboard site, single file website, real estate portal, realtor marketplace, animated realty site, login signup website, real estate design
 
 **Description ki shuruaat (first 160 chars Google/Etsy dono padhte hain):**
-> Build your own real estate marketplace website template with this fully animated property listing site HTML. Features login, listing wizard, and EMI calculator.
-- _Placed the primary buyer search phrase 'Real Estate Marketplace Website Template' at the very beginning of the Etsy title for maximum search relevance._
-- _Kept title under 140 characters and ensured natural phrasing while targeting key search terms like property listing site HTML and EMI calculator._
-- _Maintained the exact 13 tags from the listing data since they are well-optimized long-tail keywords for this digital product type._
+> Looking for a real estate marketplace website? This Real Estate Marketplace Website Template is an instant digital download - ready to use, easy to customise and fully yours after purchase. No shipping and no waiting: get the files right after checkout.
+- _Main search phrase 'real estate marketplace website' title ke shuru mein rakha (competitors mein sabse common)._
+- _Competitors ke top-ranked listings ke proven long-tail tags add kiye._
 
 ### ✅ Aapke liye to-do (jo API se nahi ho sakta)
-- [ ] Add a short video preview in your Etsy listing showing the 3-step listing wizard and EMI calculator in action to build buyer confidence.
-- [ ] Clearly specify in the description that this is a single self-contained index.html file with no complex build steps required.
-- [ ] Highlight the inclusion of the owner dashboard and login features so developers know it is a fully interactive demo, not just a static page.
-- [ ] Consider bundling instructions or documentation on how to customize the template colors and branding for their own real estate business.
 
 ### 📣 Free social posts (copy-paste)
-- **Instagram:** Launch your own property platform with this single-file real estate marketplace HTML template! Features a working listing wizard, login, and EMI calculator. Link in bio to download.
-- **Facebook:** Looking to build a property portal? Check out this fully animated real estate marketplace website template with zero framework setup required. Get the instant digital download today!
-- **TikTok/Reels hook:** How to launch a real estate website template in minutes using just one HTML file...
-- **Reddit title** (sirf allowed subreddits mein, self-promo rules padh ke): Built a single-file real estate marketplace HTML template with a listing wizard and EMI calculator
-_Copy source: gemini_
+- **Instagram:** 🚀 New: Real Estate Marketplace Website Template - instant download, ready to customise. Link in bio! #propertymarketplace #realestatehtml #propertyportalsite #buysellproperty #emicalculatorsite #ownerdashboardsite #etsy #digitaldownload #template #smallbusiness
+- **Facebook:** Save hours of work: Real Estate Marketplace Website Template is ready to use today. Instant download on Etsy 👉
+- **TikTok/Reels hook:** POV: you launch your site in an afternoon with this real estate marketplace website ⚡
+- **Reddit title** (sirf allowed subreddits mein, self-promo rules padh ke): I built a real estate marketplace website - would love feedback on the design
+_Copy source: rules_
 
 ## 📌 Pinterest (10 pins, channel: `rss`)
 Pins RSS feed mein add ho gaye - Pinterest inhe khud aapke board par publish karega.
@@ -94,4 +90,4 @@ Pins RSS feed mein add ho gaye - Pinterest inhe khud aapke board par publish kar
 | [Real Estate Marketplace Website Template…](https://www.etsy.com/listing/4576461938/propconnect-property-marketplace-website) | 0.54 | traffic | 5 | 0 | 100 |
 | [Animated E-Commerce Website Template |…](https://www.etsy.com/listing/4570568421/animated-e-commerce-website-template) | 0.42 | momentum | 8 | 0 | 96 |
 
-_Generated by Etsy Growth Engine · LLM: gemini_
+_Generated by Etsy Growth Engine · LLM: rule-based (free)_
