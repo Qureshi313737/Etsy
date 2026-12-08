@@ -6,7 +6,7 @@
 from __future__ import annotations
 
 import logging
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from email.utils import format_datetime
 from pathlib import Path
 from xml.sax.saxutils import escape as xml_escape
@@ -165,7 +165,8 @@ def build_feeds(db: Database, cfg: Config, site: Path, active_ids: set[int] | No
     use_landing = cfg.get("site.link_target", "landing") == "landing"
     rows = db.query("SELECT * FROM pin_queue WHERE status IN ('feed','exported','queued','posted') "
                     "AND channel='rss' ORDER BY id DESC LIMIT ?", (limit * 5,))
-    rows = [r for r in rows if (site / "pins" / r["image_path"]).exists()
+    start = str(cfg.get("site.feed_start_date") or "")
+    rows = [r for r in rows if (site / "pins" / r["image_path"]).exists() and r["run_date"] >= start
             and (active_ids is None or int(r["listing_id"]) in active_ids)]
     boards: dict[str, list[dict]] = {}
     for r in rows:
@@ -177,9 +178,12 @@ def build_feeds(db: Database, cfg: Config, site: Path, active_ids: set[int] | No
         entries = []
         for r in items:
             img = f"{base}/pins/{r['image_path']}"
-            link = f"{base}/p/{r['listing_id']}.html" if use_landing and base else r["link"]
+            # Pinterest skips feed items whose link it has already pinned, so every pin gets its own URL
+            link = (f"{base}/p/{r['listing_id']}.html?pin={r['id']}" if use_landing and base
+                    else r["link"] + ("&" if "?" in r["link"] else "?") + f"pin={r['id']}")
             size = (site / "pins" / r["image_path"]).stat().st_size
-            posted = datetime.fromisoformat(r["run_date"]).replace(tzinfo=timezone.utc)
+            posted = (datetime.fromisoformat(r["run_date"]).replace(tzinfo=timezone.utc)
+                      + timedelta(hours=2 + 2 * int(r["scheduled_slot"] or 0), minutes=int(r["id"]) % 60))
             entries.append(
                 f"<item><title>{xml_escape(r['title'])}</title><link>{xml_escape(link)}</link>"
                 f"<guid isPermaLink=\"false\">pin-{r['id']}-{r['image_path']}</guid>"

@@ -131,3 +131,11 @@ def test_site_tracks_new_and_removed_listings(demo_cfg):
     gone = listings[0]["listing_id"]
     assert not list((site / "p").glob(f"*{gone}.html"))
     assert f"p/{gone}.html" not in (site / "feed.xml").read_text()
+
+
+def test_feed_items_have_unique_links_for_pinterest(demo_cfg):
+    run_daily(demo_cfg, notify=False, now=at(6))
+    feed = ET.parse(demo_cfg.path("site_dir") / "feed.xml").getroot()
+    links = [i.find("link").text for i in feed.findall("./channel/item")]
+    assert len(links) == len(set(links)) == 10
+    assert all("?pin=" in link for link in links)

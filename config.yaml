@@ -61,6 +61,7 @@ site:
     - "33e96db9036eb78906bf69e7ac1f4027"
     - "1755c1df705b90604a11abe1d5865d1e"
   max_items_in_feed: 50
+  feed_start_date: "2026-12-08"  # is date se pehle ke items feed mein nahi (unke pins ban chuke)
   keep_pin_images: 300
 
 notify:
