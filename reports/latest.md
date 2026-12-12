@@ -1,66 +1,67 @@
-# 📊 CodexaUS - Daily Growth Report (2026-12-11)
+# 📊 CodexaUS - Daily Growth Report (2026-12-12)
 
 ## 🏪 Shop snapshot
 | Metric | Value |
 |---|---|
 | Active listings | 11 |
-| Views (30 din) *(estimate)* | 88 |
+| Views (30 din) *(estimate)* | 87 |
 | Sales (7 din) | 0 (- vs pichhla hafta) |
 | Revenue (7 din) | ₹0.00 (-) |
 | Revenue (30 din) | ₹0.00 |
 | Conversion (30 din) | 0.00% |
 | Zero-sale listings (30 din) | 11 |
 
-## 🎯 Aaj ka focus product: Dark E-commerce Website Template, Responsive Online Store HTML CSS, Product Filter &…
-[Etsy par dekho](https://www.etsy.com/listing/4574345062/modern-e-commerce-website-template) · Price ₹960 (~$10.34) · Weakness score **0.50**
+## 🎯 Aaj ka focus product: Real Estate Website Template, Animated Property Listings HTML, Mortgage Calculator & 3D…
+[Etsy par dekho](https://www.etsy.com/listing/4573778096/real-estate-website-template-animated) · Price ₹692 (~$7.48) · Weakness score **0.59**
 
 **Diagnosis:** Traffic problem - log is product ko dekh hi nahi rahe (low views)
-- Views 6 (shop median 6) - search mein dikh nahi raha
+- Views 4 (shop median 6) - search mein dikh nahi raha
 - Is window mein ek bhi sale nahi
 
 | Views 30d | Favorites 30d | Sales 30d | Conversion | Quality |
 |---|---|---|---|---|
-| 6 | 0 | 0 | 0.00% | 100/100 |
+| 4 | 0 | 0 | 0.00% | 100/100 |
 
 ### 🔍 Market analysis (Etsy search, live)
-- **"dark e-commerce website template"** - 202 competing listings, median price ₹4,549.16
-- **"dark ecommerce site"** - 28 competing listings, median price ₹4,804.98
-- **"modern store design"** - 6,518 competing listings, median price ₹5,103.60
-- 💰 Aapka price ₹960 (~$10.34) market ke sabse saste 10% mein hai (median ₹4,805 (~$51.76)). Bahut sasta price quality par shak paida karta hai - ₹2,692 (~$29.00) se ₹4,805 (~$51.76) ke beech test karo.
-- Top competitor tags: `shopify template, shopify theme, website template, dark shopify theme, ecommerce template, shopify website, ecommerce website, fashion website, shopify store, ecommerce theme, clothing website, streetwear website`
-- Aapke paas missing: `shopify template, shopify theme, website template, dark shopify theme, ecommerce template, shopify website, ecommerce website, fashion website, shopify store, ecommerce theme`
+- **"real estate website template"** - 1,306 competing listings, median price ₹2,959.08
+- **"real estate template"** - 63,819 competing listings, median price ₹913.36
+- **"home listing website"** - 576 competing listings, median price ₹2,221.77
+- 💰 Aapka price ₹692 (~$7.48) market ke saste side par hai (median ₹1,851 (~$19.99)). Agar photos/quality strong hain to ₹748 (~$8.08) se ₹1,851 (~$19.99) ke beech test karke margin badhao.
+- Top competitor tags: `real estate template, real estate agent, real estate website, realtor website, realtor marketing, website template, real estate, canva template, real estate canva, realtor template, canva website, property website`
+- Aapke paas missing: `real estate agent, real estate website, realtor marketing, website template, real estate, canva template, real estate canva, realtor template, canva website, property website`
 - Best-performing competitors:
-  - [Clean Skincare Shopify Theme 2.0 | White Minimal Website Template |…](https://www.etsy.com/listing/1746224000/clean-skincare-shopify-theme-20-white) - ₹12,069.19, 691 favorites
-  - [Men&#39;s Luxury Shopify Theme - Dark & Elegant E-commerce Design…](https://www.etsy.com/listing/1531093832/mens-luxury-shopify-theme-dark-elegant-e) - ₹5,751.21, 42 favorites
-  - [DIY Fashion Clothing Website Banner Shopify Bundle Set Templates…](https://www.etsy.com/listing/1262822939/diy-fashion-clothing-website-banner) - ₹1,455.34, 263 favorites
+  - [Real Estate Templates, Real Estate Marketing, Realtor Templates…](https://www.etsy.com/listing/1618697007/real-estate-templates-real-estate) - ₹2,298.61, 882 favorites
+  - [Keller Williams Seller Questionnaire, Real Estate Template…](https://www.etsy.com/listing/828800518/keller-williams-seller-questionnaire) - ₹648.02, 272 favorites
+  - [Luxury Real Estate Templates Canva, Gold Realtor Marketing, Real…](https://www.etsy.com/listing/1824250459/luxury-real-estate-templates-canva-gold) - ₹64,801.76, 248 favorites
 
 ### ✍️ SEO upgrade (suggestion - suggest-only mode (seo.auto_apply: false))
-**Old title:** Dark E-commerce Website Template, Responsive Online Store HTML CSS, Product Filter & Wishlist, Modern Shop Design, Aurora
+**Old title:** Real Estate Website Template, Animated Property Listings HTML, Mortgage Calculator & 3D Room Tour, Realtor Agency Site, Solara
 
-**New title:** `Dark E-commerce Website Template, Responsive Online Store HTML CSS, Product Filter & Wishlist, Modern Shop Design`
+**New title:** `Real Estate Website Template, Animated Property Listings HTML, Realtor Agency Site with Mortgage Calculator, Solara`
 
 **New 13 tags (copy-paste):**
 ```
-dark ecommerce site, dark mode website, online store html, responsive store, ecommerce html css, store landing page, modern store design, aurora template, web store template, product filter site, wishlist website, dark theme template, storefront template
+real estate template, realtor website, property listings, mortgage calculator, 3d room tour, real estate agency, home listing site, single html website, realtor html code, property agent site, luxury property site, real estate site, agency web template
 ```
+Added: home listing site, realtor html code, real estate site, agency web template · Removed: home listing website, project tracker site, buy rent property, realtor html
 
 **Description ki shuruaat (first 160 chars Google/Etsy dono padhte hain):**
-> Dark e-commerce website template featuring a responsive online store HTML CSS design with product filter and wishlist interactions. Aurora provides a complete storefront foundation for modern online brands.
-- _Placed the primary high-volume keyword 'Dark E-commerce Website Template' at the very beginning of the title for maximum Etsy search visibility._
-- _Kept all 13 tags strictly under the 20-character limit with zero duplicates, targeting specific long-tail searches like 'dark ecommerce site' and 'online store html'._
-- _Included the exact primary search phrase in the first 160 characters of the description intro to boost SEO relevance._
+> Upgrade your online presence with this animated real estate website template. Features property listings, mortgage calculator, and a 3d room tour in a single file.
+- _Placed the primary buyer search phrase 'Real Estate Website Template' right at the beginning of the Etsy title for optimal search ranking._
+- _Utilized high-performing competitor phrases such as realtor website and property listings while maintaining natural readability._
+- _Ensured all 13 tags strictly adhere to the 20-character limit and target specific long-tail buyer intent without repeating words._
 
 ### ✅ Aapke liye to-do (jo API se nahi ho sakta)
-- [ ] Add multiple high-resolution mockup images showcasing the responsive mobile, tablet, and desktop layouts.
-- [ ] Include a short GIF or video clip in the listing to demonstrate the smooth aurora animations and interactive wishlist/filter features.
-- [ ] Clearly outline the exact file formats included in the digital download package within the description text.
-- [ ] Consider adjusting your pricing strategy closer to the market median or running a strategic promotional discount to build initial traction and reviews.
+- [ ] Add a clear visual preview or video showing how the 3D room tour and mortgage calculator actually function in real time.
+- [ ] Specify technical requirements clearly in the description so buyers know how to host or edit the single HTML file.
+- [ ] Include a brief guide on how easy it is to customize the property listings and agent directory within the file.
+- [ ] Highlight the value of having a self-contained HTML file without complex database setup for independent agents.
 
 ### 📣 Free social posts (copy-paste)
-- **Instagram:** Launch your next online shop with Aurora, our modern dark e-commerce website template! Featuring responsive HTML CSS layouts, product filtering, and wishlist interactions. Link in bio to get started.
-- **Facebook:** Looking to build a professional online store with a sleek dark aesthetic? Our Aurora dark e-commerce website template includes responsive layouts, product filters, and wishlist features. Check it out today!
-- **TikTok/Reels hook:** How to build a dark mode online store in minutes using this e-commerce template...
-- **Reddit title** (sirf allowed subreddits mein, self-promo rules padh ke): Released a modern dark e-commerce website template with HTML/CSS, product filtering, and wishlist features
+- **Instagram:** Elevate your property business with Solara, an animated real estate website template featuring a built-in mortgage calculator and 3D room tour. Link in bio to get yours! #RealEstateWebsite #RealtorLife #WebTemplate
+- **Facebook:** Looking to launch or upgrade your real estate agency website? Check out Solara, a bright, animated multi-page real estate platform in a single HTML file complete with property listings and a live mortgage calculator. Visit our shop to learn more!
+- **TikTok/Reels hook:** How to build a stunning realtor website using a single HTML file with animated property listings
+- **Reddit title** (sirf allowed subreddits mein, self-promo rules padh ke): Built an animated single-file real estate website template with a mortgage calculator and 3D room tour
 _Copy source: gemini_
 
 ## 📌 Pinterest (10 pins, channel: `rss`)
@@ -69,20 +70,21 @@ Pins RSS feed mein add ho gaye - Pinterest inhe khud aapke board par publish kar
 
 | # | Product | Template | Headline style | Board | Focus |
 |---|---|---|---|---|---|
-| 1 | Dark E-commerce Website Template… | frame | benefit | Website Templates | ⭐ |
-| 2 | Dark E-commerce Website Template… | collage | seasonal | Website Templates | ⭐ |
-| 3 | Dark E-commerce Website Template… | split | keyword | Website Templates | ⭐ |
-| 4 | Dark E-commerce Website Template… | label | price | Website Templates | ⭐ |
-| 5 | Dark E-commerce Website Template… | banner | question | Website Templates | ⭐ |
-| 6 | Luxury Real Estate Website Template… | split | gift | Website Templates |  |
-| 7 | Animated E-Commerce Website Template |… | frame | seasonal | Website Templates |  |
-| 8 | Gym Website Template HTML CSS |… | frame | benefit | Website Templates |  |
-| 9 | Wedding Website Template with RSVP… | frame | keyword | Website Templates |  |
-| 10 | Interactive 3D Eye Anatomy Atlas… | banner | benefit | Website Templates |  |
+| 1 | Real Estate Website Template, Animated… | collage | question | Website Templates | ⭐ |
+| 2 | Real Estate Website Template, Animated… | banner | gift | Website Templates | ⭐ |
+| 3 | Real Estate Website Template, Animated… | frame | seasonal | Website Templates | ⭐ |
+| 4 | Real Estate Website Template, Animated… | split | benefit | Website Templates | ⭐ |
+| 5 | Real Estate Website Template, Animated… | label | price | Website Templates | ⭐ |
+| 6 | Luxury Real Estate Website Template… | split | seasonal | Website Templates |  |
+| 7 | Animated E-Commerce Website Template |… | split | keyword | Website Templates |  |
+| 8 | Gym Website Template HTML CSS |… | label | gift | Website Templates |  |
+| 9 | Wedding Website Template with RSVP… | banner | benefit | Website Templates |  |
+| 10 | Interactive 3D Eye Anatomy Atlas… | split | benefit | Website Templates |  |
 
 ## 📈 Pichhle pushes ka result
 | Product | Focus date | Views 7d before → after | Sales 7d before → after |
 |---|---|---|---|
+| Animated E-Commerce Website Template |… | 2026-12-05 | 0 → 4 | 0.0 → 0 |
 | Real Estate Website Template, Animated… | 2026-11-26 | 0 → 2 | 0.0 → 0 |
 
 ## 🔻 Sabse weak 5 products
