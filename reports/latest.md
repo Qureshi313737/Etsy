@@ -1,4 +1,4 @@
-# 📊 CodexaUS - Daily Growth Report (2026-12-17)
+# 📊 CodexaUS - Daily Growth Report (2026-12-18)
 
 ## 🏪 Shop snapshot
 | Metric | Value |
@@ -11,56 +11,57 @@
 | Conversion (30 din) | 0.00% |
 | Zero-sale listings (30 din) | 12 |
 
-## 🎯 Aaj ka focus product: Wedding Planner Workbook, Fillable PDF and Budget Spreadsheet, Guest List Tracker…
-[Etsy par dekho](https://www.etsy.com/listing/4639795577/wedding-planner-workbook-fillable-pdf) · Price ₹789 (~$8.56) · Weakness score **0.61**
+## 🎯 Aaj ka focus product: Dark E-commerce Website Template, Responsive Online Store HTML CSS, Product Filter &…
+[Etsy par dekho](https://www.etsy.com/listing/4574345062/modern-e-commerce-website-template) · Price ₹960 (~$10.39) · Weakness score **0.58**
 
 **Diagnosis:** Traffic problem - log is product ko dekh hi nahi rahe (low views)
-- Views 0 (shop median 5) - search mein dikh nahi raha
+- Views 4 (shop median 5) - search mein dikh nahi raha
+- Pichhle hafte traffic 100% gira hai
 - Is window mein ek bhi sale nahi
 
 | Views 30d | Favorites 30d | Sales 30d | Conversion | Quality |
 |---|---|---|---|---|
-| 0 | 0 | 0 | 0.00% | 100/100 |
+| 4 | 0 | 0 | 0.00% | 100/100 |
 
 ### 🔍 Market analysis (Etsy search, live)
-- **"wedding planner workbook"** - 1,862 competing listings, median price ₹1,105.64
-- **"wedding spreadsheet"** - 20,939 competing listings, median price ₹899.67
-- **"guest list template"** - 28,246 competing listings, median price ₹539.46
-- 💰 Price ₹789 (~$8.56) market range mein hai (25%-75%: ₹461 (~$5.00) - ₹1,198 (~$12.99)).
-- Top competitor tags: `wedding planner, wedding spreadsheet, wedding checklist, wedding guest list, wedding budget, guest list template, rsvp tracker, wedding planning, wedding template, google sheets, wedding organizer, seating chart`
-- Aapke paas missing: `wedding guest list, rsvp tracker, wedding planning, wedding template, wedding organizer, seating chart, wedding timeline, guest list tracker, guest list, wedding binder`
+- **"dark e-commerce website template"** - 208 competing listings, median price ₹5,035.41
+- **"dark ecommerce site"** - 32 competing listings, median price ₹5,256.19
+- **"modern store design"** - 6,462 competing listings, median price ₹5,035.41
+- 💰 Aapka price ₹960 (~$10.39) market ke sabse saste 10% mein hai (median ₹5,035 (~$54.50)). Bahut sasta price quality par shak paida karta hai - ₹3,048 (~$32.99) se ₹5,035 (~$54.50) ke beech test karo.
+- Top competitor tags: `shopify template, shopify theme, website template, dark shopify theme, shopify website, ecommerce template, ecommerce website, fashion website, ecommerce theme, clothing website, shopify store, fashion shopify`
+- Aapke paas missing: `shopify template, shopify theme, website template, dark shopify theme, shopify website, ecommerce template, ecommerce website, fashion website, ecommerce theme, clothing website`
 - Best-performing competitors:
-  - [Wedding Guest List Template, Vendor Tracker Spreadsheet, Google…](https://www.etsy.com/listing/1450647721/wedding-guest-list-template-wedding) - ₹2,011.36, 924 favorites
-  - [10-in-1 Wedding Spreadsheet - Online Budget Planner, Guest List…](https://www.etsy.com/listing/1216709601/10-in-1-wedding-spreadsheet-online) - ₹921.21, 597 favorites
-  - [Digital Wedding Checklist, Wedding Spreadsheets, Wedding Planning…](https://www.etsy.com/listing/1113076572/digital-wedding-checklist-wedding) - ₹1,383.20, 406 favorites
+  - [Clean Skincare Shopify Theme 2.0 | White Minimal Website Template |…](https://www.etsy.com/listing/1746224000/clean-skincare-shopify-theme-20-white) - ₹12,010.76, 697 favorites
+  - [Men&#39;s Luxury Shopify Theme - Dark & Elegant E-commerce Design…](https://www.etsy.com/listing/1531093832/mens-luxury-shopify-theme-dark-elegant-e) - ₹5,695.43, 42 favorites
+  - [DIY Fashion Clothing Website Banner Shopify Bundle Set Templates…](https://www.etsy.com/listing/1262822939/diy-fashion-clothing-website-banner) - ₹1,435.95, 263 favorites
 
 ### ✍️ SEO upgrade (suggestion - suggest-only mode (seo.auto_apply: false))
-**Old title:** Wedding Planner Workbook, Fillable PDF and Budget Spreadsheet, Guest List Tracker, Indian and Multi-Event Weddings, Digital Download
+**Old title:** Dark E-commerce Website Template, Responsive Online Store HTML CSS, Product Filter & Wishlist, Modern Shop Design, Aurora
 
-**New title:** `Wedding Planner Workbook, Fillable PDF and Budget Spreadsheet, Guest List Tracker for Multi-Event Weddings, Digital Download`
+**New title:** `Dark E-commerce Website Template, Responsive Online Store HTML CSS, Product Filter & Wishlist, Modern Shop Design, Aurora`
 
 **New 13 tags (copy-paste):**
 ```
-wedding planner, wedding workbook, wedding spreadsheet, wedding budget, guest list template, wedding checklist, google sheets, fillable planner, digital planner, wedding printable, rsvp tracker, vendor tracker, event planner
+dark ecommerce site, dark mode website, online store html, responsive store, ecommerce html css, store landing page, modern store design, aurora template, web store template, product filter site, wishlist website, dark theme template, storefront template
 ```
-Added: rsvp tracker, vendor tracker, event planner · Removed: engagement gift, bride to be gift, planner
 
 **Description ki shuruaat (first 160 chars Google/Etsy dono padhte hain):**
-> Streamline your wedding planning with a comprehensive wedding planner workbook, fillable PDF, and budget spreadsheet. Perfect for organizing multi-event weddings.
-- _Optimized the title to lead with 'Wedding Planner Workbook' and included high-performing competitor terms like 'Budget Spreadsheet' and 'Guest List Tracker'._
-- _Maintained the exact 13-tag limit with popular long-tail keywords under 20 characters, avoiding repetitions._
-- _Ensured the description intro starts strongly with the main search phrase within the first 160 characters._
+> Build your online store with this dark e-commerce website template featuring responsive HTML CSS, product filtering, and wishlist interactions for modern shops.
+- _Maintained the exact original title since it already fits the 140 character limit and follows best practices._
+- _Kept the 13 targeted tags under 20 characters with no repeats._
+- _Crafted a search-optimized description intro putting the primary search phrase within the first 160 characters._
 
 ### ✅ Aapke liye to-do (jo API se nahi ho sakta)
-- [ ] Highlight the multi-event capability prominently in listing photos, as it sets your workbook apart for cultural and multi-day celebrations.
-- [ ] Add a clear preview image showing how the fillable PDF and Excel/Google Sheets budget trackers work together.
-- [ ] Ensure your listing description explicitly outlines how the .zip file is downloaded and unzipped to prevent customer friction.
+- [ ] Add more high-resolution mockups showing the template on mobile, tablet, and desktop viewports.
+- [ ] Include a clear step-by-step installation guide in the listing description to reassure buyers of all technical levels.
+- [ ] Consider offering a live demo link so prospective buyers can test the interactive product filter and wishlist features.
+- [ ] Highlight the exact technologies and file types included right at the top of the description.
 
 ### 📣 Free social posts (copy-paste)
-- **Instagram:** Newly engaged or planning a multi-event celebration? Our digital wedding planner workbook and budget spreadsheet keep everything in one calm, organized place. Link in bio to download instantly! ✨💍
-- **Facebook:** Planning a wedding doesn't have to be overwhelming. Get our fillable PDF wedding planner workbook, budget spreadsheet, and guest list tracker in a single instant download. Perfect for single or multi-event weddings! Check it out here:
-- **TikTok/Reels hook:** POV: You're actually staying calm while planning your entire wedding with one digital workbook.
-- **Reddit title** (sirf allowed subreddits mein, self-promo rules padh ke): Created a digital wedding planner workbook and budget spreadsheet for multi-event weddings!
+- **Instagram:** Upgrade your online store with Aurora, a sleek dark e-commerce website template featuring responsive HTML CSS, product filtering, and a built-in wishlist! Link in bio to shop.
+- **Facebook:** Looking to launch a modern online shop? Check out Aurora, our dark e-commerce website template complete with responsive layouts, product filtering, and smooth animations. Get yours today!
+- **TikTok/Reels hook:** Want to build a stunning dark-mode online store without starting from scratch?
+- **Reddit title** (sirf allowed subreddits mein, self-promo rules padh ke): I built a dark-themed responsive e-commerce website template with HTML and CSS
 _Copy source: gemini_
 
 ## 📌 Pinterest (10 pins, channel: `rss`)
@@ -69,22 +70,23 @@ Pins RSS feed mein add ho gaye - Pinterest inhe khud aapke board par publish kar
 
 | # | Product | Template | Headline style | Board | Focus |
 |---|---|---|---|---|---|
-| 1 | Wedding Planner Workbook, Fillable PDF… | frame | gift | Website Templates | ⭐ |
-| 2 | Wedding Planner Workbook, Fillable PDF… | split | price | Website Templates | ⭐ |
-| 3 | Wedding Planner Workbook, Fillable PDF… | label | benefit | Website Templates | ⭐ |
-| 4 | Wedding Planner Workbook, Fillable PDF… | collage | seasonal | Website Templates | ⭐ |
-| 5 | Wedding Planner Workbook, Fillable PDF… | banner | keyword | Website Templates | ⭐ |
-| 6 | Luxury Real Estate Website Template… | label | keyword | Website Templates |  |
-| 7 | Wedding Website Template with RSVP… | label | seasonal | Website Templates |  |
-| 8 | Animated E-Commerce Website Template |… | collage | benefit | Website Templates |  |
-| 9 | Interactive 3D Eye Anatomy Atlas… | label | gift | Website Templates |  |
-| 10 | Gym Website Template HTML CSS |… | collage | gift | Website Templates |  |
+| 1 | Dark E-commerce Website Template… | banner | seasonal | Website Templates | ⭐ |
+| 2 | Dark E-commerce Website Template… | frame | price | Website Templates | ⭐ |
+| 3 | Dark E-commerce Website Template… | collage | keyword | Website Templates | ⭐ |
+| 4 | Dark E-commerce Website Template… | split | benefit | Website Templates | ⭐ |
+| 5 | Dark E-commerce Website Template… | label | gift | Website Templates | ⭐ |
+| 6 | Luxury Real Estate Website Template… | split | benefit | Website Templates |  |
+| 7 | Wedding Planner Workbook, Fillable PDF… | banner | gift | Website Templates |  |
+| 8 | Wedding Website Template with RSVP… | split | seasonal | Website Templates |  |
+| 9 | Animated E-Commerce Website Template |… | split | keyword | Website Templates |  |
+| 10 | Gym Website Template HTML CSS |… | split | benefit | Website Templates |  |
 
 ## 📈 Pichhle pushes ka result
 | Product | Focus date | Views 7d before → after | Sales 7d before → after |
 |---|---|---|---|
+| Dark E-commerce Website Template… | 2026-12-11 | 3 → 0 | 0.0 → 0 |
 | Luxury Real Estate Website Template, HTML… | 2026-12-10 | 0 → 0 | 0.0 → 0 |
-| Real Estate Website Template, Animated… | 2026-12-09 | 2 → 1 | 0.0 → 0 |
+| Real Estate Website Template, Animated… | 2026-12-09 | 2 → 2 | 0.0 → 0 |
 | Real Estate Marketplace Website Template… | 2026-12-08 | 2 → 0 | 0.0 → 0 |
 | Wedding Website Template with RSVP… | 2026-12-06 | 0 → 0 | 0.0 → 0 |
 | Animated E-Commerce Website Template |… | 2026-12-05 | 0 → 0 | 0.0 → 0 |
@@ -94,8 +96,8 @@ Pins RSS feed mein add ho gaye - Pinterest inhe khud aapke board par publish kar
 |---|---|---|---|---|---|
 | [Luxury Real Estate Website Template, HTML…](https://www.etsy.com/listing/4634152367/luxury-real-estate-website-template-html) | 0.61 | traffic | 0 | 0 | 96 |
 | [Wedding Planner Workbook, Fillable PDF and…](https://www.etsy.com/listing/4639795577/wedding-planner-workbook-fillable-pdf) | 0.61 | traffic | 0 | 0 | 100 |
-| [Dark E-commerce Website Template…](https://www.etsy.com/listing/4574345062/modern-e-commerce-website-template) | 0.56 | traffic | 4 | 0 | 100 |
-| [Real Estate Marketplace Website Template…](https://www.etsy.com/listing/4576461938/propconnect-property-marketplace-website) | 0.56 | traffic | 4 | 0 | 100 |
-| [7-Page Gym Website Template with BMI…](https://www.etsy.com/listing/4595034542/fitness-website-template-animated-gym) | 0.56 | traffic | 4 | 0 | 100 |
+| [Dark E-commerce Website Template…](https://www.etsy.com/listing/4574345062/modern-e-commerce-website-template) | 0.58 | traffic | 4 | 0 | 100 |
+| [Real Estate Marketplace Website Template…](https://www.etsy.com/listing/4576461938/propconnect-property-marketplace-website) | 0.58 | traffic | 4 | 0 | 100 |
+| [7-Page Gym Website Template with BMI…](https://www.etsy.com/listing/4595034542/fitness-website-template-animated-gym) | 0.58 | traffic | 4 | 0 | 100 |
 
 _Generated by Etsy Growth Engine · LLM: gemini_
