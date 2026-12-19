@@ -1,67 +1,68 @@
-# 📊 CodexaUS - Daily Growth Report (2026-12-18)
+# 📊 CodexaUS - Daily Growth Report (2026-12-19)
 
 ## 🏪 Shop snapshot
 | Metric | Value |
 |---|---|
 | Active listings | 12 |
-| Views (30 din) *(estimate)* | 77 |
+| Views (30 din) *(estimate)* | 75 |
 | Sales (7 din) | 0 (- vs pichhla hafta) |
 | Revenue (7 din) | ₹0.00 (-) |
 | Revenue (30 din) | ₹0.00 |
 | Conversion (30 din) | 0.00% |
 | Zero-sale listings (30 din) | 12 |
 
-## 🎯 Aaj ka focus product: Dark E-commerce Website Template, Responsive Online Store HTML CSS, Product Filter &…
-[Etsy par dekho](https://www.etsy.com/listing/4574345062/modern-e-commerce-website-template) · Price ₹960 (~$10.39) · Weakness score **0.58**
+## 🎯 Aaj ka focus product: Luxury Real Estate Website Template, HTML Landing Page for Realtors, Responsive Property…
+[Etsy par dekho](https://www.etsy.com/listing/4634152367/luxury-real-estate-website-template-html) · Price ₹324 (~$3.50) · Weakness score **0.61**
 
 **Diagnosis:** Traffic problem - log is product ko dekh hi nahi rahe (low views)
-- Views 4 (shop median 5) - search mein dikh nahi raha
-- Pichhle hafte traffic 100% gira hai
+- Views 0 (shop median 5) - search mein dikh nahi raha
 - Is window mein ek bhi sale nahi
 
 | Views 30d | Favorites 30d | Sales 30d | Conversion | Quality |
 |---|---|---|---|---|
-| 4 | 0 | 0 | 0.00% | 100/100 |
+| 0 | 0 | 0 | 0.00% | 96/100 |
 
 ### 🔍 Market analysis (Etsy search, live)
-- **"dark e-commerce website template"** - 208 competing listings, median price ₹5,035.41
-- **"dark ecommerce site"** - 32 competing listings, median price ₹5,256.19
-- **"modern store design"** - 6,462 competing listings, median price ₹5,035.41
-- 💰 Aapka price ₹960 (~$10.39) market ke sabse saste 10% mein hai (median ₹5,035 (~$54.50)). Bahut sasta price quality par shak paida karta hai - ₹3,048 (~$32.99) se ₹5,035 (~$54.50) ke beech test karo.
-- Top competitor tags: `shopify template, shopify theme, website template, dark shopify theme, shopify website, ecommerce template, ecommerce website, fashion website, ecommerce theme, clothing website, shopify store, fashion shopify`
-- Aapke paas missing: `shopify template, shopify theme, website template, dark shopify theme, shopify website, ecommerce template, ecommerce website, fashion website, ecommerce theme, clothing website`
+- **"luxury real estate website"** - 375 competing listings, median price ₹4,622.61
+- **"real estate template"** - 64,959 competing listings, median price ₹924.71
+- **"editable template"** - 2,525,315 competing listings, median price ₹604.37
+- 💰 Aapka price ₹324 (~$3.50) market ke sabse saste 10% mein hai (median ₹1,075 (~$11.63)). Bahut sasta price quality par shak paida karta hai - ₹556 (~$6.01) se ₹1,075 (~$11.63) ke beech test karo.
+- Top competitor tags: `real estate template, editable template, real estate agent, realtor marketing, real estate website, realtor website, luxury real estate, canva template, website template, real estate, instant download, realtor template`
+- Aapke paas missing: `real estate agent, realtor marketing, realtor website, luxury real estate, canva template, instant download, realtor template, property website, realtor branding, real estate canva`
 - Best-performing competitors:
-  - [Clean Skincare Shopify Theme 2.0 | White Minimal Website Template |…](https://www.etsy.com/listing/1746224000/clean-skincare-shopify-theme-20-white) - ₹12,010.76, 697 favorites
-  - [Men&#39;s Luxury Shopify Theme - Dark & Elegant E-commerce Design…](https://www.etsy.com/listing/1531093832/mens-luxury-shopify-theme-dark-elegant-e) - ₹5,695.43, 42 favorites
-  - [DIY Fashion Clothing Website Banner Shopify Bundle Set Templates…](https://www.etsy.com/listing/1262822939/diy-fashion-clothing-website-banner) - ₹1,435.95, 263 favorites
+  - [Real Estate Home Buyer and Seller Guide Bundle, Real Estate…](https://www.etsy.com/listing/1519136252/real-estate-home-buyer-and-seller-guide) - ₹2,773.20, 1514 favorites
+  - [Modern Minimalist Wedding Signs Bundle, 80+ Reception Table Signs…](https://www.etsy.com/listing/1561877399/modern-minimalist-wedding-signs-bundle) - ₹3,204.39, 2397 favorites
+  - [Real Estate Templates Bundle, Realtor Templates, Real Estate…](https://www.etsy.com/listing/4332365981/real-estate-templates-bundle-realtor) - ₹4,568.05, 549 favorites
 
 ### ✍️ SEO upgrade (suggestion - suggest-only mode (seo.auto_apply: false))
-**Old title:** Dark E-commerce Website Template, Responsive Online Store HTML CSS, Product Filter & Wishlist, Modern Shop Design, Aurora
+**Old title:** Luxury Real Estate Website Template, HTML Landing Page for Realtors, Responsive Property Listing Site, Editable Single Page
 
-**New title:** `Dark E-commerce Website Template, Responsive Online Store HTML CSS, Product Filter & Wishlist, Modern Shop Design, Aurora`
+**New title:** `Luxury Real Estate Website Template, Responsive HTML Landing Page for Realtors, Editable Property Listing Site`
 
 **New 13 tags (copy-paste):**
 ```
-dark ecommerce site, dark mode website, online store html, responsive store, ecommerce html css, store landing page, modern store design, aurora template, web store template, product filter site, wishlist website, dark theme template, storefront template
+real estate website, website template, realtor website, property listing, landing page, luxury real estate, html landing page, real estate template, editable template, agent website, real estate branding, realtor marketing, single page website
 ```
+Added: realtor website, property listing, luxury real estate, html landing page, agent website, real estate branding, realtor marketing, single page website · Removed: real estate, website, digital product, template, editable website, real-estate, print, toy
 
 **Description ki shuruaat (first 160 chars Google/Etsy dono padhte hain):**
-> Build your online store with this dark e-commerce website template featuring responsive HTML CSS, product filtering, and wishlist interactions for modern shops.
-- _Maintained the exact original title since it already fits the 140 character limit and follows best practices._
-- _Kept the 13 targeted tags under 20 characters with no repeats._
-- _Crafted a search-optimized description intro putting the primary search phrase within the first 160 characters._
+> Elevate your property listings with a luxury real estate website template. This responsive HTML landing page for realtors is fully editable and easy to use.
+- _Optimized the Etsy title with high-volume search phrases first, keeping it under 140 characters and removing forbidden all-caps or repetitive punctuation._
+- _Curated 13 long-tail Etsy tags directly reflecting competitor keyword data while omitting low-performing, irrelevant tags like print or toy._
+- _Enhanced the description intro to place the main search phrase in the first 160 characters for better search visibility._
 
 ### ✅ Aapke liye to-do (jo API se nahi ho sakta)
-- [ ] Add more high-resolution mockups showing the template on mobile, tablet, and desktop viewports.
-- [ ] Include a clear step-by-step installation guide in the listing description to reassure buyers of all technical levels.
-- [ ] Consider offering a live demo link so prospective buyers can test the interactive product filter and wishlist features.
-- [ ] Highlight the exact technologies and file types included right at the top of the description.
+- [ ] Align your pricing strategy closer to market median or run strategic promotional discounts to build initial sales history and social proof.
+- [ ] Add clear, step-by-step instructions in your listing description on how to edit and host the HTML template for non-technical buyers.
+- [ ] Include a live demo link in your listing description so potential buyers can preview the Villa Aurelia layout in action.
+- [ ] Expand your listing photo carousel to show mobile responsiveness, close-ups of specific sections, and the editing process.
+- [ ] 6 photos - 8-10 tak le jao
 
 ### 📣 Free social posts (copy-paste)
-- **Instagram:** Upgrade your online store with Aurora, a sleek dark e-commerce website template featuring responsive HTML CSS, product filtering, and a built-in wishlist! Link in bio to shop.
-- **Facebook:** Looking to launch a modern online shop? Check out Aurora, our dark e-commerce website template complete with responsive layouts, product filtering, and smooth animations. Get yours today!
-- **TikTok/Reels hook:** Want to build a stunning dark-mode online store without starting from scratch?
-- **Reddit title** (sirf allowed subreddits mein, self-promo rules padh ke): I built a dark-themed responsive e-commerce website template with HTML and CSS
+- **Instagram:** Showcase your high-end properties with a luxury real estate website template designed for modern agents. Grab this editable HTML landing page today! Link in bio.
+- **Facebook:** Looking to upgrade your real estate marketing? Present your properties with a responsive HTML landing page template made for realtors. Instant digital download available now.
+- **TikTok/Reels hook:** How to build a luxury real estate website in minutes using a simple HTML template
+- **Reddit title** (sirf allowed subreddits mein, self-promo rules padh ke): Created a luxury real estate website template for agents and web designers - HTML landing page
 _Copy source: gemini_
 
 ## 📌 Pinterest (10 pins, channel: `rss`)
@@ -70,23 +71,23 @@ Pins RSS feed mein add ho gaye - Pinterest inhe khud aapke board par publish kar
 
 | # | Product | Template | Headline style | Board | Focus |
 |---|---|---|---|---|---|
-| 1 | Dark E-commerce Website Template… | banner | seasonal | Website Templates | ⭐ |
-| 2 | Dark E-commerce Website Template… | frame | price | Website Templates | ⭐ |
-| 3 | Dark E-commerce Website Template… | collage | keyword | Website Templates | ⭐ |
-| 4 | Dark E-commerce Website Template… | split | benefit | Website Templates | ⭐ |
-| 5 | Dark E-commerce Website Template… | label | gift | Website Templates | ⭐ |
-| 6 | Luxury Real Estate Website Template… | split | benefit | Website Templates |  |
-| 7 | Wedding Planner Workbook, Fillable PDF… | banner | gift | Website Templates |  |
-| 8 | Wedding Website Template with RSVP… | split | seasonal | Website Templates |  |
-| 9 | Animated E-Commerce Website Template |… | split | keyword | Website Templates |  |
-| 10 | Gym Website Template HTML CSS |… | split | benefit | Website Templates |  |
+| 1 | Luxury Real Estate Website Template… | frame | question | Website Templates | ⭐ |
+| 2 | Luxury Real Estate Website Template… | split | price | Website Templates | ⭐ |
+| 3 | Luxury Real Estate Website Template… | collage | seasonal | Website Templates | ⭐ |
+| 4 | Luxury Real Estate Website Template… | label | gift | Website Templates | ⭐ |
+| 5 | Luxury Real Estate Website Template… | banner | keyword | Website Templates | ⭐ |
+| 6 | Wedding Planner Workbook, Fillable PDF… | label | benefit | Website Templates |  |
+| 7 | Wedding Website Template with RSVP… | banner | gift | Website Templates |  |
+| 8 | Animated E-Commerce Website Template |… | collage | keyword | Website Templates |  |
+| 9 | Gym Website Template HTML CSS |… | banner | seasonal | Website Templates |  |
+| 10 | Interactive 3D Eye Anatomy Atlas… | banner | keyword | Website Templates |  |
 
 ## 📈 Pichhle pushes ka result
 | Product | Focus date | Views 7d before → after | Sales 7d before → after |
 |---|---|---|---|
+| Real Estate Website Template, Animated… | 2026-12-12 | 2 → 2 | 0.0 → 0 |
 | Dark E-commerce Website Template… | 2026-12-11 | 3 → 0 | 0.0 → 0 |
 | Luxury Real Estate Website Template, HTML… | 2026-12-10 | 0 → 0 | 0.0 → 0 |
-| Real Estate Website Template, Animated… | 2026-12-09 | 2 → 2 | 0.0 → 0 |
 | Real Estate Marketplace Website Template… | 2026-12-08 | 2 → 0 | 0.0 → 0 |
 | Wedding Website Template with RSVP… | 2026-12-06 | 0 → 0 | 0.0 → 0 |
 | Animated E-Commerce Website Template |… | 2026-12-05 | 0 → 0 | 0.0 → 0 |
