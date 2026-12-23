@@ -1,18 +1,18 @@
-# 📊 CodexaUS - Daily Growth Report (2026-12-22)
+# 📊 CodexaUS - Daily Growth Report (2026-12-23)
 
 ## 🏪 Shop snapshot
 | Metric | Value |
 |---|---|
 | Active listings | 12 |
-| Views (30 din) *(estimate)* | 66 |
+| Views (30 din) *(estimate)* | 65 |
 | Sales (7 din) | 0 (- vs pichhla hafta) |
 | Revenue (7 din) | ₹0.00 (-) |
 | Revenue (30 din) | ₹0.00 |
 | Conversion (30 din) | 0.00% |
 | Zero-sale listings (30 din) | 12 |
 
-## 🎯 Aaj ka focus product: Luxury Real Estate Website Template, HTML Landing Page for Realtors, Responsive Property…
-[Etsy par dekho](https://www.etsy.com/listing/4634152367/luxury-real-estate-website-template-html) · Price ₹324 (~$3.50) · Weakness score **0.61**
+## 🎯 Aaj ka focus product: Wedding Planner Workbook, Fillable PDF and Budget Spreadsheet, Guest List Tracker…
+[Etsy par dekho](https://www.etsy.com/listing/4639795577/wedding-planner-workbook-fillable-pdf) · Price ₹789 (~$8.50) · Weakness score **0.61**
 
 **Diagnosis:** Traffic problem - log is product ko dekh hi nahi rahe (low views)
 - Views 0 (shop median 4) - search mein dikh nahi raha
@@ -20,49 +20,49 @@
 
 | Views 30d | Favorites 30d | Sales 30d | Conversion | Quality |
 |---|---|---|---|---|
-| 0 | 0 | 0 | 0.00% | 96/100 |
+| 0 | 0 | 0 | 0.00% | 100/100 |
 
 ### 🔍 Market analysis (Etsy search, live)
-- **"luxury real estate website"** - 371 competing listings, median price ₹4,849.33
-- **"real estate template"** - 65,224 competing listings, median price ₹910.12
-- **"editable template"** - 2,511,034 competing listings, median price ₹647.48
-- 💰 Aapka price ₹324 (~$3.50) market ke sabse saste 10% mein hai (median ₹1,017 (~$10.99)). Bahut sasta price quality par shak paida karta hai - ₹604 (~$6.53) se ₹1,017 (~$10.99) ke beech test karo.
-- Top competitor tags: `real estate template, editable template, real estate agent, realtor marketing, real estate website, canva template, realtor website, luxury real estate, website template, real estate, realtor template, property website`
-- Aapke paas missing: `real estate agent, realtor marketing, canva template, realtor website, luxury real estate, realtor template, property website, realtor branding, instant download, luxury website`
+- **"wedding planner workbook"** - 1,901 competing listings, median price ₹1,086.16
+- **"wedding spreadsheet"** - 22,767 competing listings, median price ₹928.19
+- **"guest list template"** - 30,203 competing listings, median price ₹543.86
+- 💰 Price ₹789 (~$8.50) market range mein hai (25%-75%: ₹469 (~$5.05) - ₹1,206 (~$12.99)).
+- Top competitor tags: `wedding planner, wedding spreadsheet, wedding checklist, wedding guest list, wedding budget, guest list template, wedding planning, wedding organizer, rsvp tracker, wedding template, google sheets, wedding timeline`
+- Aapke paas missing: `wedding guest list, wedding planning, wedding organizer, rsvp tracker, wedding template, wedding timeline, seating chart, guest list tracker, wedding binder, guest list`
 - Best-performing competitors:
-  - [Real Estate Templates Bundle, Realtor Templates, Real Estate…](https://www.etsy.com/listing/4332365981/real-estate-templates-bundle-realtor) - ₹4,569.34, 550 favorites
-  - [Real Estate Templates, Real Estate Marketing, Realtor Templates…](https://www.etsy.com/listing/1618697007/real-estate-templates-real-estate) - ₹2,296.69, 882 favorites
-  - [Seller Pre-Listing Presentation | Real Estate Template | Seller…](https://www.etsy.com/listing/1357420769/seller-pre-listing-presentation-real) - ₹1,654.86, 256 favorites
+  - [Wedding Guest List Template, Vendor Tracker Spreadsheet, Google…](https://www.etsy.com/listing/1450647721/wedding-guest-list-template-wedding) - ₹2,026.52, 924 favorites
+  - [10-in-1 Wedding Spreadsheet - Online Budget Planner, Guest List…](https://www.etsy.com/listing/1216709601/10-in-1-wedding-spreadsheet-online) - ₹927.26, 597 favorites
+  - [Digital Wedding Checklist, Wedding Spreadsheets, Wedding Planning…](https://www.etsy.com/listing/1113076572/digital-wedding-checklist-wedding) - ₹1,392.29, 406 favorites
 
 ### ✍️ SEO upgrade (suggestion - suggest-only mode (seo.auto_apply: false))
-**Old title:** Luxury Real Estate Website Template, HTML Landing Page for Realtors, Responsive Property Listing Site, Editable Single Page
+**Old title:** Wedding Planner Workbook, Fillable PDF and Budget Spreadsheet, Guest List Tracker, Indian and Multi-Event Weddings, Digital Download
 
-**New title:** `Luxury Real Estate Website Template, HTML Landing Page for Realtors, Responsive Property Listing Site, Editable Single Page`
+**New title:** `Wedding Planner Workbook, Fillable PDF & Budget Spreadsheet, Indian and Multi-Event Wedding Guest List Tracker, Digital Download`
 
 **New 13 tags (copy-paste):**
 ```
-real estate website, website template, landing page, realtor website, property website, editable website, luxury real estate, agent website, html template, real estate agent, broker website, realtor template, single page site
+wedding planner, wedding spreadsheet, wedding budget, guest list template, wedding checklist, fillable planner, wedding workbook, google sheets, digital planner, rsvp tracker, wedding organizer, bridal planner, engagement gift
 ```
-Added: realtor website, property website, luxury real estate, agent website, html template, real estate agent, broker website, realtor template, single page site · Removed: real estate, website, digital product, template, editable template, real-estate, real estate template, print, toy
+Added: rsvp tracker, wedding organizer, bridal planner · Removed: bride to be gift, wedding printable, planner
 
 **Description ki shuruaat (first 160 chars Google/Etsy dono padhte hain):**
-> Luxury real estate website template designed as an HTML landing page for realtors. Present your property listings with a responsive, editable single-page site.
-- _Optimized primary search phrase at the beginning of the title for Etsy SEO._
-- _Removed irrelevant tags like 'print' and 'toy' and replaced them with high-intent real estate and web design search terms._
-- _Ensured all 13 tags are under 20 characters and use long-tail keyword variations._
+> Plan your wedding with this fillable PDF wedding planner workbook and budget spreadsheet. Perfect for multi-event weddings, guest list tracking, and seamless timelines.
+- _Placed the primary buyer search phrase 'Wedding Planner Workbook' at the very beginning of the title._
+- _Incorporated high-volume competitor search phrases like 'budget spreadsheet', 'guest list tracker', and 'multi-event wedding'._
+- _Kept character count under the 140 limit and used natural comma separation with permitted punctuation._
+- _Selected 13 unique, highly relevant long-tail tags under 20 characters based on top competitor data._
 
 ### ✅ Aapke liye to-do (jo API se nahi ho sakta)
-- [ ] Add a preview link to a live demo of the HTML template so buyers can test the responsive design.
-- [ ] Clearly state in the listing description what software or text editor is required to edit the HTML file.
-- [ ] Include step-by-step instructions on how to update the placeholder text and images for non-technical users.
-- [ ] Highlight that this is an instant digital download so buyers know they will receive the files immediately after purchase.
-- [ ] 6 photos - 8-10 tak le jao
+- [ ] Add clear preview images showing the exact filled-out pages of the A4 and US Letter PDF versions.
+- [ ] Include a short instructional graphic or GIF demonstrating how the spreadsheet auto-calculates the wedding budget.
+- [ ] Explicitly highlight in the description that the file works seamlessly across both Google Sheets and Microsoft Excel.
+- [ ] Add a customer review quote or FAQ section addressing how quick and easy the instant download process is.
 
 ### 📣 Free social posts (copy-paste)
-- **Instagram:** Elevate your property listings with our luxury real estate website template! Designed for agents who want a polished, high-end online presence. Link in bio to download.
-- **Facebook:** Looking for a professional way to showcase your real estate listings? Our luxury real estate website template is an editable HTML landing page built for modern realtors. Check it out today!
-- **TikTok/Reels hook:** How to build a luxury real estate website in minutes as an agent...
-- **Reddit title** (sirf allowed subreddits mein, self-promo rules padh ke): Created a luxury real estate website template for HTML landing pages
+- **Instagram:** Planning a multi-event wedding? Stay completely organized from engagement to reception with our comprehensive Wedding Planner Workbook and Budget Spreadsheet! 💍✨ Instant digital download includes fillable PDFs and guest list trackers. Link in bio to get yours!
+- **Facebook:** Take the stress out of wedding planning with our fillable PDF Wedding Planner Workbook and Budget Spreadsheet! Designed for both single and multi-event celebrations, it includes guest list trackers, vendor comparisons, and 12-month checklists. Grab your digital download today!
+- **TikTok/Reels hook:** How I planned my entire multi-event wedding without losing my mind using this digital planner...
+- **Reddit title** (sirf allowed subreddits mein, self-promo rules padh ke): Created a comprehensive digital wedding planner workbook and budget spreadsheet for multi-event weddings
 _Copy source: gemini_
 
 ## 📌 Pinterest (10 pins, channel: `rss`)
@@ -71,23 +71,23 @@ Pins RSS feed mein add ho gaye - Pinterest inhe khud aapke board par publish kar
 
 | # | Product | Template | Headline style | Board | Focus |
 |---|---|---|---|---|---|
-| 1 | Luxury Real Estate Website Template… | banner | gift | Website Templates | ⭐ |
-| 2 | Luxury Real Estate Website Template… | collage | price | Website Templates | ⭐ |
-| 3 | Luxury Real Estate Website Template… | frame | question | Website Templates | ⭐ |
-| 4 | Luxury Real Estate Website Template… | label | keyword | Website Templates | ⭐ |
-| 5 | Luxury Real Estate Website Template… | split | seasonal | Website Templates | ⭐ |
-| 6 | Wedding Planner Workbook, Fillable PDF… | collage | gift | Website Templates |  |
-| 7 | Wedding Website Template with RSVP… | label | keyword | Website Templates |  |
-| 8 | Animated E-Commerce Website Template |… | banner | seasonal | Website Templates |  |
-| 9 | Gym Website Template HTML CSS |… | split | benefit | Website Templates |  |
-| 10 | Interactive 3D Eye Anatomy Atlas… | banner | benefit | Website Templates |  |
+| 1 | Wedding Planner Workbook, Fillable PDF… | frame | keyword | Website Templates | ⭐ |
+| 2 | Wedding Planner Workbook, Fillable PDF… | collage | gift | Website Templates | ⭐ |
+| 3 | Wedding Planner Workbook, Fillable PDF… | split | benefit | Website Templates | ⭐ |
+| 4 | Wedding Planner Workbook, Fillable PDF… | banner | seasonal | Website Templates | ⭐ |
+| 5 | Wedding Planner Workbook, Fillable PDF… | label | price | Website Templates | ⭐ |
+| 6 | Luxury Real Estate Website Template… | label | keyword | Website Templates |  |
+| 7 | Wedding Website Template with RSVP… | label | benefit | Website Templates |  |
+| 8 | Animated E-Commerce Website Template |… | label | seasonal | Website Templates |  |
+| 9 | Interactive 3D Eye Anatomy Atlas… | banner | gift | Website Templates |  |
+| 10 | Gym Website Template HTML CSS |… | frame | benefit | Website Templates |  |
 
 ## 📈 Pichhle pushes ka result
 | Product | Focus date | Views 7d before → after | Sales 7d before → after |
 |---|---|---|---|
+| Luxury Real Estate Website Template, HTML… | 2026-12-16 | 0 → 0 | 0.0 → 0 |
 | Dark E-commerce Website Template… | 2026-12-15 | 0 → 0 | 0.0 → 0 |
 | Wedding Planner Workbook, Fillable PDF and… | 2026-12-14 | 0 → 0 | 0.0 → 0 |
-| Luxury Real Estate Website Template, HTML… | 2026-12-13 | 0 → 0 | 0.0 → 0 |
 | Real Estate Website Template, Animated… | 2026-12-12 | 2 → 1 | 0.0 → 0 |
 | Real Estate Marketplace Website Template… | 2026-12-08 | 2 → 0 | 0.0 → 0 |
 | Wedding Website Template with RSVP… | 2026-12-06 | 0 → 0 | 0.0 → 0 |
